@@ -1,0 +1,1000 @@
+﻿customer_id,customer_name,customer_age,gender,customer_segment,customer_city,customer_state,customer_country,region,customer_postal_code,customer_acquisition_cost
+CUST-000001,Donna Miller,54,Female,Consumer,Laurenland,Dubai,UAE,South,11253,13.58
+CUST-000002,Joseph James,61,Male,Consumer,Lake Peter,Lower Saxony,Germany,North,47778,27.45
+CUST-000003,Daniel Smith,47,Male,Consumer,Seanview,North Rhine,Germany,West,13900,31.53
+CUST-000004,David Lopez,30,Male,VIP,Hawkinshaven,Pennsylvania,USA,East,53984,16.02
+CUST-000005,Dakota Davis,55,Female,Consumer,New Carlymouth,Florida,USA,South,50994,41.34
+CUST-000006,Alexander Gutierrez,72,Female,Consumer,Lake Rachelbury,Scotland,UK,North,75468,40.89
+CUST-000007,Adriana Jennings,27,Female,Premium,East Joseph,New York,USA,East,35681,25.52
+CUST-000008,Trevor Brown,40,Male,Consumer,Hillport,Illinois,USA,Central,63970,66.68
+CUST-000009,Kirsten Ward,59,Male,Consumer,Lake Colleen,Michigan,USA,Central,78332,31.03
+CUST-000010,Christina Ellis,35,Female,VIP,West Adam,Lower Saxony,Germany,North,52365,28.54
+CUST-000011,Martin Oliver,72,Female,VIP,Scottchester,Sharjah,UAE,North,85833,32.86
+CUST-000012,Terri Taylor,44,Female,Premium,Carrieborough,Illinois,USA,Central,63285,46.97
+CUST-000013,Leon Oconnell,55,Female,VIP,Kellyfort,North Carolina,USA,South,75982,35.51
+CUST-000014,Kimberly Nguyen,72,Female,Consumer,Lisafurt,Pennsylvania,USA,East,48344,72.75
+CUST-000015,Daniel Elliott,62,Female,Premium,Lake Katrina,Illinois,USA,Central,4028,48.45
+CUST-000016,Stephanie Murray,43,Female,Business,South Lauren,North Carolina,USA,South,91312,74.92
+CUST-000017,Chad Abbott,30,Female,Premium,Chambersberg,New York,USA,East,83513,18.9
+CUST-000018,Kevin King,47,Female,Consumer,Lake Rodney,North Carolina,USA,South,49913,72.74
+CUST-000019,Charles Ewing,49,Female,Premium,Aguilarside,Maharashtra,India,West,66903,15.73
+CUST-000020,Sandra Kane,31,Male,VIP,Stephensstad,Karnataka,India,South,92465,30.31
+CUST-000021,Paula Herrera,48,Female,Business,North Kaylastad,Ohio,USA,Central,22303,6.89
+CUST-000022,Deborah Williams,48,Male,Consumer,Rasmussenmouth,Alberta,Canada,Central,56921,24.74
+CUST-000023,Daniel Garcia,30,Female,Consumer,New Julie,Wales,UK,West,73638,33.24
+CUST-000024,Beverly Johnston,34,Male,Consumer,Brooksmouth,New York,USA,East,89571,12.03
+CUST-000025,Brianna Mason,25,Female,Consumer,Whitneyfort,Georgia,USA,South,14204,20.57
+CUST-000026,Kenneth Knapp,43,Female,Consumer,North Marieberg,Florida,USA,South,46157,62.94
+CUST-000027,Larry Gibson,33,Female,Consumer,New Timothy,North Rhine,Germany,West,62912,57.81
+CUST-000028,Connor Bowen,30,Female,VIP,Floresport,California,USA,West,6357,17.8
+CUST-000029,Lisa Wilson,38,Female,Premium,Deborahburgh,Pennsylvania,USA,East,97558,22.01
+CUST-000030,John Thompson,32,Female,Consumer,West Anita,North Carolina,USA,South,61063,8.77
+CUST-000031,Jesse Sullivan,69,Male,Business,East Danielle,Quebec,Canada,East,57141,79.73
+CUST-000032,Randall Mclaughlin,61,Male,Consumer,South Brittany,Florida,USA,South,51466,8.72
+CUST-000033,Adam Lewis,50,Female,Consumer,Karenland,Victoria,Australia,South,76175,74.18
+CUST-000034,Cristian Wiggins,29,Male,Consumer,West Mark,Bavaria,Germany,South,60473,61.31
+CUST-000035,Daniel Lambert,60,Female,Premium,Rosemouth,Ohio,USA,Central,78747,69.24
+CUST-000036,Paul Long,57,Female,Consumer,West Michaelmouth,North Carolina,USA,South,81419,6.44
+CUST-000037,Gerald Nunez,68,Female,Consumer,Samanthashire,Bavaria,Germany,South,11609,30.88
+CUST-000038,Emily Edwards,66,Male,Consumer,West Daryl,Pennsylvania,USA,East,49430,52.78
+CUST-000039,Heather Dixon,34,Female,Consumer,Carlsonshire,Michigan,USA,Central,50794,51.47
+CUST-000040,Rodney Tucker,54,Female,Consumer,New Garrett,England,UK,North,38359,26.12
+CUST-000041,Donald Edwards,30,Male,Premium,Harveystad,Scotland,UK,North,1757,51.7
+CUST-000042,Todd Lee,63,Female,Consumer,Maynardhaven,Florida,USA,South,86100,28.49
+CUST-000043,Troy Cohen,45,Male,VIP,Mckinneymouth,Illinois,USA,Central,64555,75.16
+CUST-000044,Gary Cunningham,25,Female,Consumer,West Antonio,Florida,USA,South,29971,17.37
+CUST-000045,Amanda Jackson,64,Male,Consumer,Cunninghamfort,Texas,USA,South,72554,77.61
+CUST-000046,William Armstrong,42,Female,Consumer,Kimberlystad,Florida,USA,South,71547,9.51
+CUST-000047,Lynn Williams,26,Female,Premium,Paynechester,North Rhine,Germany,West,13924,72.83
+CUST-000048,Jill Valdez,22,Male,Premium,West Nancy,Uttar Pradesh,India,North,4725,39.68
+CUST-000049,Shannon Bailey,58,Female,Consumer,South Michelleville,Ohio,USA,Central,31557,71.34
+CUST-000050,Jason Rojas,37,Female,Consumer,Michellechester,Pennsylvania,USA,East,22256,13.03
+CUST-000051,Christina Glover,71,Male,Consumer,Port Brian,North Carolina,USA,South,46483,37.25
+CUST-000052,Amanda Carlson,66,Female,Consumer,West Tiffany,Illinois,USA,Central,38857,13.77
+CUST-000053,Keith Adams,32,Female,Premium,East Sydneychester,Ohio,USA,Central,8271,52.42
+CUST-000054,Victoria Camacho,41,Male,Business,Lake Michelle,Georgia,USA,South,33226,30.8
+CUST-000055,Dustin Morris,64,Male,Consumer,Port Megan,Texas,USA,South,51973,70.48
+CUST-000056,Tracy Ray,57,Female,Consumer,Courtneyfurt,Queensland,Australia,North,59744,29.51
+CUST-000057,Charles Norton,66,Male,Premium,South Zacharyview,Ohio,USA,Central,91557,12.41
+CUST-000058,Sharon Wood,70,Male,Business,Murphytown,Pennsylvania,USA,East,96540,21.1
+CUST-000059,Christopher Stanton,26,Female,Premium,Melissaside,Lower Saxony,Germany,North,52630,51.27
+CUST-000060,Jeffery Jordan,28,Female,Consumer,South Joseph,New York,USA,East,37672,47.6
+CUST-000061,Matthew Lane,71,Male,Consumer,Kramerton,Hesse,Germany,Central,6522,63.65
+CUST-000062,Cory Bowers,73,Male,Consumer,Smithburgh,Michigan,USA,Central,58341,56.9
+CUST-000063,Stephen Braun,72,Male,Premium,Harrisberg,Ajman,UAE,North,85697,15.34
+CUST-000064,Kevin Baxter,59,Male,VIP,Clarencestad,North Rhine,Germany,West,33320,40.8
+CUST-000065,Christopher Beck,62,Female,Consumer,North Randy,Ohio,USA,Central,40544,46.8
+CUST-000066,Jessica Fischer,30,Male,Consumer,Riosville,Pennsylvania,USA,East,643,68.07
+CUST-000067,Jason Miller,63,Male,Premium,New Erin,Florida,USA,South,1718,62.14
+CUST-000068,Alan Cooper,30,Male,Business,Port Robertberg,North Carolina,USA,South,63114,13.9
+CUST-000069,Chad Reyes,39,Male,Premium,North Lawrenceport,Illinois,USA,Central,18474,75.28
+CUST-000070,Patrick Li,43,Male,Premium,Lake Victoria,Georgia,USA,South,19225,77.84
+CUST-000071,Casey Elliott,34,Female,Consumer,South Michael,Quebec,Canada,East,28426,22.94
+CUST-000072,Courtney Hernandez,32,Female,Premium,Jensenmouth,Uttar Pradesh,India,North,28975,10.76
+CUST-000073,Christopher Garcia,36,Male,Business,New Jessicastad,Northern Ireland,UK,West,56781,8.51
+CUST-000074,Leonard Taylor,41,Female,Consumer,Deannabury,North Carolina,USA,South,73035,12.94
+CUST-000075,Carolyn Griffith,49,Female,Consumer,Kimberlytown,North Carolina,USA,South,86799,25.86
+CUST-000076,Nancy Harris,32,Male,Consumer,Lake Peter,Texas,USA,South,85195,67.05
+CUST-000077,Brian Hurst,21,Male,VIP,South Paul,California,USA,West,32100,46.78
+CUST-000078,Victor Wheeler,71,Male,Consumer,West Sarahberg,Uttar Pradesh,India,North,51204,28.48
+CUST-000079,Michelle Carroll,19,Female,Business,Amyburgh,Maharashtra,India,West,62237,52.66
+CUST-000080,Stephanie Townsend,74,Male,Consumer,New Carlosview,California,USA,West,28778,8.23
+CUST-000081,Bill Brown,70,Male,VIP,Hunterhaven,Northern Ireland,UK,West,54952,15.98
+CUST-000082,Rodney Morales,22,Male,Consumer,West Christopher,Maharashtra,India,West,10858,13.07
+CUST-000083,William Harris,46,Female,VIP,New Mark,Michigan,USA,Central,77366,41.3
+CUST-000084,Cynthia Davenport,49,Male,Consumer,West Hollybury,Western Australia,Australia,West,8090,71.33
+CUST-000085,John Middleton,20,Female,Premium,South Cherylton,England,UK,North,41040,29.33
+CUST-000086,Elizabeth Barrett,34,Female,Premium,North Alexander,North Carolina,USA,South,18485,65.41
+CUST-000087,Jacqueline Martin,39,Male,Premium,Alexandraview,California,USA,West,22385,39.08
+CUST-000088,Nathan Brady,59,Male,Premium,Jessicaville,Wales,UK,West,4348,56.6
+CUST-000089,Matthew Patterson,66,Male,Consumer,West Jennifershire,Illinois,USA,Central,82752,71.53
+CUST-000090,Chris Gibson,22,Male,Consumer,Brianshire,North Carolina,USA,South,22374,17.02
+CUST-000091,Michael Scott,62,Female,Premium,New Emilyville,New York,USA,East,30438,59.32
+CUST-000092,Joyce Smith,63,Male,Consumer,East Brandonstad,Texas,USA,South,50698,54.63
+CUST-000093,Samantha White,69,Male,Consumer,New Lindachester,New York,USA,East,29928,67.26
+CUST-000095,Marc Butler,29,Male,Consumer,East Jeffreyhaven,South Australia,Australia,South,6520,36.5
+CUST-000096,Nathan Shaw,68,Male,Premium,Clineport,Ohio,USA,Central,43400,5.85
+CUST-000097,Stephanie Jones,61,Male,Premium,Jamesshire,Pennsylvania,USA,East,40335,32.31
+CUST-000099,Christopher Bryant,25,Female,Consumer,East Adam,Georgia,USA,South,54245,8.79
+CUST-000100,Jodi Sanchez,29,Male,Consumer,West Aaronfurt,Florida,USA,South,97242,28.82
+CUST-000101,Jessica Payne,53,Female,Consumer,South Travis,Gujarat,India,West,8351,38.75
+CUST-000102,Andrew Weaver,46,Female,Consumer,Christopherbury,California,USA,West,68626,29.9
+CUST-000103,Jessica Garcia,24,Male,Consumer,Villegasland,Pennsylvania,USA,East,76623,30.08
+CUST-000104,Teresa Thomas,53,Female,Consumer,Jonesshire,Pennsylvania,USA,East,8664,20.64
+CUST-000105,Robert Huang,54,Female,Consumer,West Jose,Georgia,USA,South,41789,25.11
+CUST-000106,Cody Anderson,53,Male,Consumer,Louisview,California,USA,West,31120,67.05
+CUST-000107,Ryan Brandt,47,Male,Consumer,East Danielmouth,England,UK,North,61587,53.11
+CUST-000108,Sara Long,46,Male,Consumer,Tamiborough,Pennsylvania,USA,East,59734,14.16
+CUST-000109,Charles Harris,68,Male,Premium,North Ericport,Michigan,USA,Central,92868,66.95
+CUST-000110,Lee Martinez,26,Female,Consumer,Eddiebury,North Carolina,USA,South,47128,54.23
+CUST-000111,Kyle Baker,28,Male,Consumer,Jorgeburgh,Scotland,UK,North,4574,11.09
+CUST-000112,Heidi Williams,59,Male,Consumer,North Steven,Michigan,USA,Central,18823,17.68
+CUST-000113,Randy Williams,48,Female,VIP,East James,Illinois,USA,Central,53006,26.71
+CUST-000114,Stephanie Bond,70,Female,Consumer,New Brendaland,Texas,USA,South,3358,51.41
+CUST-000115,David Brown,41,Female,Consumer,Lambland,Manitoba,Canada,Central,43957,75.08
+CUST-000116,Nathan Mccoy,60,Male,Consumer,East Sandrachester,California,USA,West,95453,50.24
+CUST-000117,Wendy Gonzalez,64,Female,VIP,Thompsonborough,Ohio,USA,Central,25031,79.4
+CUST-000118,David Dunlap,18,Female,Premium,North Christina,North Rhine,Germany,West,81369,50.19
+CUST-000119,Randall Johnson,21,Male,Business,Andradefort,New York,USA,East,8493,55.54
+CUST-000120,Joshua Griffin,62,Male,VIP,Gonzalezhaven,Texas,USA,South,33157,75.79
+CUST-000121,John Phillips,66,Female,Consumer,South Kimberlystad,New York,USA,East,63374,25.69
+CUST-000122,Christopher Reyes,42,Male,Business,Paulburgh,Florida,USA,South,3917,29.29
+CUST-000123,Crystal Pham,73,Female,Consumer,Brianfort,Pennsylvania,USA,East,69894,14.82
+CUST-000124,Amy Washington,39,Male,Consumer,East Craig,Wales,UK,West,86597,79.77
+CUST-000125,Luis Robinson,49,Male,Consumer,Port Wendybury,Victoria,Australia,South,75958,39.9
+CUST-000126,Michael Silva,26,Female,VIP,Savannahburgh,Lower Saxony,Germany,North,23582,41.2
+CUST-000127,John Ferguson,19,Male,Consumer,Robintown,California,USA,West,92703,27.19
+CUST-000128,Meghan Salinas,48,Female,VIP,New Stacy,Pennsylvania,USA,East,65018,49.4
+CUST-000129,Joel Stewart,37,Female,Consumer,North Brianbury,Texas,USA,South,3113,11.74
+CUST-000130,Jackie Meza,35,Male,VIP,Port David,Lower Saxony,Germany,North,94471,16.3
+CUST-000131,Amber Thompson,23,Female,Consumer,Brianberg,Michigan,USA,Central,77389,57.34
+CUST-000132,Alisha Smith,53,Female,VIP,Port Aliciastad,Ohio,USA,Central,10007,51.09
+CUST-000133,Gregory Lang,55,Male,Consumer,Willismouth,Illinois,USA,Central,40053,21.34
+CUST-000134,Janet Thomas,21,Male,Consumer,Connerfort,Georgia,USA,South,85590,8.19
+CUST-000135,Nathaniel Mcmahon,29,Male,Premium,Jeffreyshire,Wales,UK,West,23484,30.7
+CUST-000136,Marcus Daugherty,49,Female,Consumer,Davidtown,Western Australia,Australia,West,92514,42.42
+CUST-000137,Logan Mann,22,Male,Premium,East Carriebury,New York,USA,East,84340,63.49
+CUST-000138,Nicholas Gross,32,Female,Consumer,West Julie,Pennsylvania,USA,East,31695,46.58
+CUST-000139,Stacy Myers,63,Male,VIP,Port Jennamouth,Michigan,USA,Central,59041,76.82
+CUST-000140,Ariana Zuniga,52,Female,VIP,West Jonathanville,Florida,USA,South,94927,33.8
+CUST-000141,Michael Flores,19,Female,Consumer,Costachester,Texas,USA,South,65130,12.12
+CUST-000142,Alexander Clark,37,Male,VIP,Garciafort,New York,USA,East,76267,78.26
+CUST-000143,Aaron Cruz,28,Female,Business,South Charles,Quebec,Canada,East,4880,48.7
+CUST-000144,Nicole Bell,18,Male,Consumer,North Matthewfurt,Ohio,USA,Central,21591,41.68
+CUST-000145,Debra Mcdaniel,37,Female,Consumer,West Brookefort,Texas,USA,South,92841,52.43
+CUST-000146,Kenneth Flores,52,Female,Premium,New Pamela,California,USA,West,21092,24.26
+CUST-000147,Jessica Payne,56,Female,Premium,South Heidi,Georgia,USA,South,95139,51.44
+CUST-000148,Anthony Dunlap,30,Female,Consumer,Kennethville,Hesse,Germany,Central,7006,41.9
+CUST-000149,Brian Rivera,62,Female,Consumer,Hernandezstad,New York,USA,East,1001,77.26
+CUST-000150,Sara Fernandez,65,Male,Consumer,Gonzaleztown,New York,USA,East,27626,62.86
+CUST-000151,Philip Dunn,73,Male,Premium,South Meganport,Georgia,USA,South,52597,45.83
+CUST-000152,Ronald Phillips,31,Male,Business,Christopherside,North Carolina,USA,South,51294,44.24
+CUST-000153,George Carter,36,Female,Consumer,Jacobton,Pennsylvania,USA,East,35011,51.02
+CUST-000155,Thomas Jacobson,24,Female,Consumer,Lindseychester,Ohio,USA,Central,99651,57.63
+CUST-000156,Jackson Mcclure,63,Male,Consumer,Cardenaschester,Maharashtra,India,West,70691,59.93
+CUST-000157,Scott Baker,33,Male,Premium,South Kent,Lower Saxony,Germany,North,52248,29.85
+CUST-000158,Heather Davis,71,Female,Premium,North Stacy,Karnataka,India,South,59357,28.04
+CUST-000159,Brittany Spencer,45,Female,Consumer,Port James,Illinois,USA,Central,6094,48.84
+CUST-011573,Gloria Mayer,67,Non-Binary,Consumer,East Kathrynfort,Lower Saxony,Germany,North,20277,61.14
+CUST-000160,Raven Klein,64,Male,Consumer,Harrisberg,Baden-WÃ¼rttemberg,Germany,South,78495,10.75
+CUST-000161,Gerald Joyce,31,Male,Business,North Paulfurt,Scotland,UK,North,72859,38.88
+CUST-000162,Rodney Mcneil,47,Female,Consumer,Starktown,Manitoba,Canada,Central,92305,78.94
+CUST-000163,Jonathan Bartlett,55,Male,Consumer,Rodriguezberg,Northern Ireland,UK,West,19925,53.62
+CUST-000164,Mark Hill,55,Male,Premium,North Annaville,New York,USA,East,37999,15.15
+CUST-000165,Cindy Mills,66,Male,Premium,Bakerfort,Illinois,USA,Central,75477,48.63
+CUST-000166,Ashley Aguilar,55,Female,Consumer,Richardfurt,Georgia,USA,South,5584,55.67
+CUST-000167,Mikayla Beard,21,Female,Consumer,North Julie,Texas,USA,South,35704,46.43
+CUST-000168,Chelsea Johnson,47,Male,Consumer,Larryfort,Pennsylvania,USA,East,91751,24.07
+CUST-000169,Randy Koch,53,Female,Premium,East Kevin,Pennsylvania,USA,East,97982,73.1
+CUST-013464,Penny Smith,63,Non-Binary,Consumer,New Yvette,Hesse,Germany,Central,89139,69.79
+CUST-000170,Gail Compton,35,Male,Premium,Jessicaland,Alberta,Canada,Central,25134,70.25
+CUST-000171,Scott Petersen,48,Female,Business,Figueroahaven,Ohio,USA,Central,49510,61.64
+CUST-000172,Scott Mcintyre,56,Female,Consumer,North Larry,Florida,USA,South,66927,64.36
+CUST-000173,Lori Robertson,29,Female,Consumer,East Jamesborough,Lower Saxony,Germany,North,8054,75.57
+CUST-000174,Richard Deleon,18,Male,Consumer,Janetview,Abu Dhabi,UAE,South,48781,34.56
+CUST-000175,John Bryant,61,Male,Consumer,Lake Anthonystad,Texas,USA,South,64567,48.55
+CUST-000176,Madison Wagner,54,Male,Consumer,Matthewsstad,Queensland,Australia,North,45622,63.94
+CUST-000177,Brooke Thompson,47,Male,Consumer,West Anthonyton,Ajman,UAE,North,21853,66.08
+CUST-000178,Frank Kline,50,Female,Premium,Port Jeffrey,Michigan,USA,Central,30006,6.81
+CUST-000179,Melissa Chan,61,Male,Business,Palmertown,Ohio,USA,Central,62641,33.74
+CUST-000180,Erica Adams,54,Female,Consumer,East Johnnyport,British Columbia,Canada,West,93921,38.09
+CUST-000181,Rhonda Holland,35,Male,Consumer,Woodardstad,Michigan,USA,Central,60662,21.36
+CUST-000182,Tammy Day,23,Male,Consumer,Silvatown,Illinois,USA,Central,67546,23.55
+CUST-000183,Johnathan Owens,48,Female,Consumer,Annaport,Scotland,UK,North,39622,51.92
+CUST-000184,Yvonne Levy,26,Male,VIP,Vanessamouth,Hesse,Germany,Central,36792,64.08
+CUST-000185,Gabrielle Olson,70,Female,Premium,Jacobhaven,Pennsylvania,USA,East,31997,11.01
+CUST-000186,Jose Dawson,46,Male,Premium,Guerreroberg,Illinois,USA,Central,95041,23.31
+CUST-000187,Rachel Trujillo,52,Male,Consumer,Jordanchester,Michigan,USA,Central,53532,41.25
+CUST-000188,Anthony Jimenez,25,Male,Consumer,West Jessica,Ohio,USA,Central,29646,5.55
+CUST-000189,Paul Johnson,20,Male,Premium,Knoxstad,Illinois,USA,Central,66995,70.85
+CUST-000190,Gina Little,31,Female,Consumer,West Connor,Ohio,USA,Central,17270,8.3
+CUST-000191,Kevin Jackson,58,Female,Consumer,Lake Rachel,Michigan,USA,Central,86279,29.78
+CUST-000192,Joyce Hardy,33,Female,Consumer,Robertmouth,Michigan,USA,Central,49218,17.74
+CUST-000193,Christopher Kelly,34,Female,Premium,South Brianshire,North Rhine,Germany,West,76563,17.46
+CUST-000195,Jorge Carter,30,Male,Premium,Port Melissaberg,Florida,USA,South,26754,17.74
+CUST-000196,Sheryl Jones,45,Female,Consumer,Thomasburgh,Illinois,USA,Central,11093,36.16
+CUST-000197,Patrick Evans,37,Female,Business,West Cynthia,Pennsylvania,USA,East,1118,8.11
+CUST-000198,Matthew Benitez,43,Female,Consumer,New Kathy,Scotland,UK,North,64670,34.49
+CUST-000199,Tony Welch,30,Male,Premium,New Ryan,Florida,USA,South,56784,20.58
+CUST-000200,Shannon Clark,27,Female,Business,Smithside,New York,USA,East,26638,10.46
+CUST-000201,Kristen Chan,67,Female,VIP,Katherinehaven,Northern Ireland,UK,West,25480,29.37
+CUST-000202,Richard Sanford,43,Female,Consumer,East Heather,Alberta,Canada,Central,45635,34.95
+CUST-000203,Jessica Dodson,68,Female,Consumer,Garyton,Northern Ireland,UK,West,39586,19.61
+CUST-000204,Andrew Smith,29,Female,Premium,Ryanberg,Pennsylvania,USA,East,45423,67.45
+CUST-000205,Larry Garcia,69,Female,Premium,East Stacy,North Carolina,USA,South,53374,15.5
+CUST-000206,Stacy Bryant,52,Male,Premium,East Jessica,England,UK,North,77793,47.64
+CUST-000207,Wendy Henry,39,Male,Consumer,South Nancyview,England,UK,North,70589,14.98
+CUST-000208,Andrew Walker,61,Female,Consumer,Lake Danieltown,Florida,USA,South,6823,14.57
+CUST-000209,William Martinez,58,Male,Premium,Martinezview,New York,USA,East,62681,41.29
+CUST-000210,Cindy Wheeler,40,Female,Consumer,West Robertville,Maharashtra,India,West,87333,23.29
+CUST-000211,Hannah Butler,38,Male,Premium,South Maria,Pennsylvania,USA,East,14252,20.76
+CUST-000212,Jacqueline Harris,68,Female,Consumer,Danielville,Pennsylvania,USA,East,65740,8.25
+CUST-000213,Abigail Dean,44,Male,Premium,Marieborough,England,UK,North,47414,64.72
+CUST-000214,William Williamson,43,Female,Consumer,New Tylerborough,Illinois,USA,Central,90705,28.8
+CUST-000215,James Gonzalez,71,Male,Consumer,North Emilyville,North Carolina,USA,South,75756,26.61
+CUST-000216,Jade Phillips,67,Male,Consumer,Port Williamville,South Australia,Australia,South,34041,11.85
+CUST-000217,Sarah Rivera,28,Female,Consumer,Josephton,Tamil Nadu,India,South,13583,40.37
+CUST-000218,Elizabeth Hernandez,41,Male,Consumer,Michaelmouth,Northern Ireland,UK,West,56337,14.4
+CUST-000219,Dawn Bryant,52,Female,Consumer,North Melissaburgh,Pennsylvania,USA,East,43579,69.62
+CUST-000220,Lisa Sawyer,60,Female,Premium,Natalieland,Michigan,USA,Central,49341,65.63
+CUST-000221,Joanna Davis,42,Female,Premium,Rossmouth,Victoria,Australia,South,36130,18.56
+CUST-000222,Michael Kim,51,Male,Consumer,Marshburgh,Bavaria,Germany,South,15319,37.7
+CUST-000223,Lisa White,62,Female,Premium,North Robert,Texas,USA,South,77931,11.12
+CUST-000224,Mary Vaughn,56,Female,Premium,Whitefurt,Baden-WÃ¼rttemberg,Germany,South,47503,48.42
+CUST-000225,David Barber,41,Male,Consumer,South Samantha,Bavaria,Germany,South,15303,53.7
+CUST-015826,Timothy Carroll,40,Non-Binary,Consumer,West Sharonside,Lower Saxony,Germany,North,96692,10.02
+CUST-000226,Cheryl Huffman,26,Male,Consumer,West Dianatown,Ohio,USA,Central,92850,29.96
+CUST-000227,Paige Alexander,74,Female,Premium,Lake Morgan,Ohio,USA,Central,68540,54.73
+CUST-014785,Miranda Warren,56,Non-Binary,Consumer,Michaelview,Texas,USA,South,97428,66.74
+CUST-000228,Alexandra Haynes,19,Female,Premium,South Dorothybury,Florida,USA,South,63668,20.63
+CUST-000229,Michael Rhodes,58,Female,Consumer,Hernandezside,Georgia,USA,South,80836,72.3
+CUST-000230,Brian Schneider,70,Male,Consumer,New Melinda,Western Australia,Australia,West,65491,20.71
+CUST-000231,Molly Jones,30,Female,Premium,Floresmouth,Georgia,USA,South,36959,62
+CUST-000232,Brent Walker,19,Female,Premium,Powellbury,Gujarat,India,West,10833,65.28
+CUST-000233,Stephen Solis,38,Female,Premium,Millerfort,Illinois,USA,Central,59099,62.44
+CUST-000234,Leslie Hooper,42,Male,Consumer,North Richardton,Texas,USA,South,73525,18.68
+CUST-000235,Andrea Petersen,42,Female,Consumer,Pamelaside,Ohio,USA,Central,27613,42.83
+CUST-000236,Diamond Bryant,52,Male,Premium,Michaelton,Scotland,UK,North,29719,22.42
+CUST-000237,Megan Rivera,36,Female,VIP,Moranstad,South Australia,Australia,South,94337,66.89
+CUST-000238,Shaun Davis,32,Female,VIP,North Matthew,South Australia,Australia,South,83556,18.71
+CUST-000239,Tamara Carter,55,Female,Premium,Jacquelineton,Ohio,USA,Central,22017,72.74
+CUST-000240,Travis Underwood,71,Male,Consumer,Rodriguezborough,Pennsylvania,USA,East,25082,65.66
+CUST-000241,David Phelps,59,Female,VIP,South Makayla,Victoria,Australia,South,25480,63.88
+CUST-000242,Jennifer Rodriguez,53,Male,Business,Williamsshire,Scotland,UK,North,16651,56.19
+CUST-000243,Kelsey Hayes,42,Male,Consumer,South Adam,Northern Ireland,UK,West,96998,23.27
+CUST-000244,Brandon Mcconnell,51,Male,Consumer,Glassburgh,California,USA,West,91178,38.41
+CUST-000245,Beth Cross,65,Male,Premium,North Paul,Scotland,UK,North,79215,65.9
+CUST-000246,Catherine Morris,37,Male,VIP,Barnesbury,Lower Saxony,Germany,North,36361,78.99
+CUST-000247,Raymond Cooper,46,Female,Consumer,Shawnberg,Northern Ireland,UK,West,18612,70.48
+CUST-000248,Robert Graves,71,Male,Business,Meganside,Quebec,Canada,East,41645,21.33
+CUST-000249,Jennifer Walls,24,Male,VIP,East Jason,Illinois,USA,Central,94136,46.17
+CUST-000250,Kelly Reed,67,Male,Consumer,Lake Debra,Michigan,USA,Central,23807,40.79
+CUST-000251,William Benson,65,Female,Premium,Jenniferstad,Lower Saxony,Germany,North,74200,12.91
+CUST-000252,Timothy Duncan,69,Male,Business,Craigside,Wales,UK,West,37978,15.65
+CUST-000253,Natalie Henderson,41,Male,Consumer,New Danielfurt,Scotland,UK,North,19549,29.46
+CUST-000255,Brian Brown,20,Female,Consumer,Lake Kristenborough,Alberta,Canada,Central,99276,78.32
+CUST-000257,Frances Thomas,32,Male,Consumer,New Kristen,Pennsylvania,USA,East,91743,38.05
+CUST-000258,Amber Howard,46,Male,Consumer,Hughesmouth,Pennsylvania,USA,East,72869,9.73
+CUST-000259,Julia Hoffman,44,Male,Premium,New Misty,Texas,USA,South,58574,49.65
+CUST-000260,Keith Beck,46,Male,VIP,Kariside,Ohio,USA,Central,97291,72.13
+CUST-000261,Brian Manning,67,Female,Consumer,West Shane,Michigan,USA,Central,89978,24.25
+CUST-000262,Maria Pruitt,19,Female,Premium,South Billyview,Wales,UK,West,73455,28.37
+CUST-000263,Carrie Parsons,42,Male,Consumer,Adammouth,South Australia,Australia,South,93521,9.1
+CUST-004696,Charles Rivers,59,Non-Binary,Consumer,East Diane,Illinois,USA,Central,55366,28.18
+CUST-000264,Joseph Martin,57,Male,Consumer,Candiceport,Quebec,Canada,East,64798,46.54
+CUST-000265,Sharon Williams,39,Female,Consumer,Port Jasminehaven,England,UK,North,29331,14.03
+CUST-000266,Kristy Pierce,63,Female,Consumer,South Amy,Wales,UK,West,53377,57.92
+CUST-000267,Susan Meyer,21,Female,Consumer,Lake Martin,New York,USA,East,47791,51.6
+CUST-000268,Christopher Walker,45,Male,Business,Barajastown,Scotland,UK,North,15537,13.1
+CUST-000269,Kelly Clements,51,Male,Consumer,North Felicia,Pennsylvania,USA,East,42566,34.39
+CUST-000270,Elizabeth Griffin,35,Male,Premium,South Jonathanport,Scotland,UK,North,3739,66.13
+CUST-000271,Patrick Hogan,34,Female,Consumer,Williehaven,Alberta,Canada,Central,58901,63.35
+CUST-000273,Rhonda Short,39,Female,Consumer,Lake Cameronborough,South Australia,Australia,South,90338,69.72
+CUST-000274,Tommy Phillips,46,Female,Consumer,Lucasland,North Carolina,USA,South,98397,35.26
+CUST-000275,Gary Huber,68,Male,Business,Benjaminland,Georgia,USA,South,7614,10.15
+CUST-000276,Roger Garcia,25,Male,Consumer,New Lorraineview,New York,USA,East,53930,10.11
+CUST-000277,Gina Johnson,36,Male,Consumer,Stewartfurt,Ohio,USA,Central,88751,32.25
+CUST-000278,Gregory King,46,Female,Consumer,Port Julieton,South Australia,Australia,South,92367,29.76
+CUST-000279,Paul Mccoy,51,Female,Premium,West Kristinport,Ohio,USA,Central,80004,79.53
+CUST-000280,David Smith,55,Male,Premium,Jamestown,Georgia,USA,South,62627,14.19
+CUST-000281,Melanie Howard,73,Male,Consumer,Roblesside,Florida,USA,South,39164,62.07
+CUST-000282,Christopher Hubbard,18,Female,Consumer,Susantown,North Carolina,USA,South,73052,76.66
+CUST-000283,Eric Robinson,44,Female,Consumer,North Ashleyfurt,Georgia,USA,South,70906,41.21
+CUST-000284,Susan Thomas,43,Female,Business,Lake Judith,Baden-WÃ¼rttemberg,Germany,South,95651,73.19
+CUST-000285,Nancy Thomas,74,Female,Premium,East Jack,Ajman,UAE,North,81357,42.78
+CUST-000286,Amy Miller,51,Male,Consumer,Lake Lauren,New York,USA,East,7629,16.99
+CUST-000287,Maurice Gutierrez,36,Female,Consumer,Newmanland,Michigan,USA,Central,38597,67.24
+CUST-000288,Mary Lee,39,Female,Consumer,Lake Beverly,Scotland,UK,North,43866,46.03
+CUST-000289,Melissa Randolph,23,Female,Consumer,North Justin,California,USA,West,9650,76.31
+CUST-000290,Emily King,30,Female,Consumer,Murphyport,Uttar Pradesh,India,North,91393,8.23
+CUST-000291,Michael Lambert,62,Female,Premium,Lindseychester,Illinois,USA,Central,22604,42.78
+CUST-000292,Rachel Stewart,50,Female,Consumer,Lake Jodi,Northern Ireland,UK,West,57664,40.86
+CUST-000293,Breanna Cunningham,52,Female,Consumer,Nataliemouth,Georgia,USA,South,58874,75.35
+CUST-000294,Adam Sanchez,40,Female,Premium,East Debbieland,Lower Saxony,Germany,North,37281,74.31
+CUST-000295,Joshua Ward,58,Male,Premium,West Jessica,Michigan,USA,Central,82633,31.7
+CUST-000296,Michael Torres,24,Female,Premium,Port Williamtown,Wales,UK,West,76770,23.14
+CUST-000297,Michele Taylor,50,Male,Consumer,North Andrea,Ohio,USA,Central,71734,53.21
+CUST-000298,Charles Jones,73,Female,Premium,West Philip,California,USA,West,77781,58.45
+CUST-000299,Beth Hammond,63,Male,Consumer,Masonland,North Carolina,USA,South,52508,43.8
+CUST-000300,Patricia Fernandez,30,Male,Consumer,Port Tamara,Northern Ireland,UK,West,80983,56.75
+CUST-000301,Jessica Carter,50,Female,Consumer,South Erik,Scotland,UK,North,74734,11.53
+CUST-000302,Michael Smith,58,Male,Consumer,Lake Jessica,California,USA,West,47529,11.73
+CUST-000303,Gabrielle Todd,54,Female,Consumer,North Joseph,Illinois,USA,Central,31174,65.92
+CUST-000304,Stacy Hopkins,21,Female,Business,Paulmouth,Texas,USA,South,6587,20.43
+CUST-000305,Billy Juarez,28,Male,Consumer,Lake Tanyaview,Texas,USA,South,97744,11.07
+CUST-000306,Brad Clark,34,Male,Business,South Desiree,Florida,USA,South,48381,29.59
+CUST-000307,Bill Wong,26,Female,Consumer,New Johnbury,Ohio,USA,Central,68182,42.65
+CUST-000308,Jose Stephens,73,Female,Consumer,Tommyfort,Western Australia,Australia,West,79696,24.28
+CUST-000309,Briana Villanueva,32,Male,Consumer,Martinland,Manitoba,Canada,Central,67942,41.55
+CUST-000310,Richard Roth,43,Male,Consumer,East Michael,Uttar Pradesh,India,North,94519,41.68
+CUST-000311,Adam Macias,19,Female,Consumer,Shepherdville,California,USA,West,63614,37.31
+CUST-000312,Dawn Lewis,73,Male,VIP,Lake Martha,Ohio,USA,Central,3443,32.24
+CUST-000313,Lisa Guerrero,69,Female,Consumer,East Crystal,Wales,UK,West,5637,45.84
+CUST-000314,Emma Mendoza,41,Female,Consumer,West Sandra,North Carolina,USA,South,68218,35.14
+CUST-000315,John Anderson,33,Male,Consumer,Lake Jessicaport,Ohio,USA,Central,11740,51.44
+CUST-000316,Patricia Thomas,37,Male,Consumer,Dillonburgh,Wales,UK,West,29253,20.3
+CUST-000317,Susan Greene,24,Female,Consumer,New Donna,Illinois,USA,Central,35172,12.96
+CUST-000318,Jay Obrien,21,Female,Consumer,Carlsonland,Maharashtra,India,West,30623,40.63
+CUST-000320,Maria Burke,61,Male,Consumer,East Thomaston,Illinois,USA,Central,70156,7.94
+CUST-000321,Gary Jennings,26,Male,Consumer,Hopkinsside,New York,USA,East,658,15.38
+CUST-000322,Nicholas Anderson,19,Male,Premium,Boydstad,Scotland,UK,North,6194,59.84
+CUST-000323,Robert Hernandez,19,Female,Consumer,Clarkefurt,Florida,USA,South,46444,75.25
+CUST-000324,Wesley Wilson,63,Male,Consumer,South Dennisfort,Western Australia,Australia,West,30976,29.59
+CUST-000325,Penny Hampton,71,Female,Consumer,Scotttown,Michigan,USA,Central,93450,69.09
+CUST-000326,Heidi Patterson,23,Male,Consumer,New Adrianborough,Alberta,Canada,Central,90647,31.71
+CUST-000327,Brianna Figueroa,22,Male,Consumer,East Ronaldshire,Georgia,USA,South,33745,58
+CUST-000328,Renee Miller,54,Male,Consumer,Cherylfurt,Texas,USA,South,99456,43.86
+CUST-000329,Julia Smith,25,Male,VIP,Whiteside,North Carolina,USA,South,73234,55.02
+CUST-000330,Linda Ortiz,52,Male,Premium,Kimfurt,Ohio,USA,Central,96941,19.47
+CUST-000331,Jose Herrera,72,Male,Premium,Lake Jerryburgh,Georgia,USA,South,13644,14.1
+CUST-000332,James Arnold,48,Female,Premium,Laurenton,Michigan,USA,Central,21569,17.47
+CUST-000333,Timothy Hinton,59,Female,Premium,Port Dustinchester,New South Wales,Australia,East,12053,14.31
+CUST-000334,Devin Shields,29,Female,Consumer,New Benjaminfurt,Ohio,USA,Central,53014,55
+CUST-000335,Jason Morales,74,Female,Consumer,Port Lorifort,North Carolina,USA,South,58037,30.08
+CUST-017335,Paul Fields,70,Non-Binary,Consumer,East Michaelhaven,England,UK,North,42223,52.85
+CUST-000336,Caleb Walker,70,Female,Consumer,Jameshaven,North Rhine,Germany,West,68109,63.08
+CUST-000337,Christina Meyer,59,Male,Consumer,West Johntown,Scotland,UK,North,21137,25.76
+CUST-000338,Alex Jefferson,38,Male,VIP,Gomezfurt,Illinois,USA,Central,53644,34.09
+CUST-000339,Holly Gilbert,26,Male,Consumer,North Andreaside,Wales,UK,West,76907,40.61
+CUST-000340,Christopher Hill,61,Female,Consumer,Jeremyborough,North Carolina,USA,South,60107,51.76
+CUST-000341,Brenda Holmes,55,Female,Business,Gregoryhaven,New York,USA,East,14455,43.85
+CUST-000342,Michael Richmond,38,Male,Consumer,Staceyhaven,Georgia,USA,South,34277,63.73
+CUST-000343,Sarah Andrews,45,Male,Consumer,Heatherfurt,Ontario,Canada,East,74316,19.62
+CUST-000344,Angelica Gordon,63,Female,Business,Susanmouth,Texas,USA,South,89838,39.97
+CUST-000345,Nancy Li,40,Male,VIP,South Darrenland,California,USA,West,50658,13.85
+CUST-000346,Timothy Sanchez,24,Male,Consumer,Port Leslie,Quebec,Canada,East,46782,36.63
+CUST-000347,Steven Matthews,51,Female,Consumer,Johnland,Alberta,Canada,Central,52789,54.03
+CUST-000348,Cynthia Gamble,41,Female,Consumer,New Sarahfort,Western Australia,Australia,West,41640,35.32
+CUST-000350,Zachary Smith,57,Female,Premium,Port Joseph,Quebec,Canada,East,30543,26.75
+CUST-000351,Emily Nicholson,40,Male,Consumer,Ericville,Texas,USA,South,16213,36.44
+CUST-012996,Michael Shannon,70,Non-Binary,VIP,Tinastad,Texas,USA,South,19702,15.39
+CUST-000352,Jillian Young,74,Female,Premium,Austinside,Queensland,Australia,North,6040,45.98
+CUST-000353,James Wright,30,Male,Consumer,Travisshire,Ohio,USA,Central,36510,12.68
+CUST-000354,Samantha Lowe,29,Female,Consumer,Raymondshire,England,UK,North,17310,69.55
+CUST-000355,Melanie Watson,29,Male,Business,Ayerston,Wales,UK,West,66361,48.17
+CUST-000356,Travis Joyce,33,Male,VIP,South Tiffany,Northern Ireland,UK,West,92021,17.04
+CUST-000357,Brian Lloyd,30,Female,Premium,North Emilyfurt,New South Wales,Australia,East,76654,14.85
+CUST-000358,Michael Dalton,67,Female,Premium,Jacobview,Florida,USA,South,31583,35.18
+CUST-000359,April Stewart,52,Male,Premium,Michaelfort,Texas,USA,South,56068,40.56
+CUST-000360,Craig Ward,28,Female,Business,Michaelfurt,Tamil Nadu,India,South,37152,38.77
+CUST-000361,Joseph Mullen,62,Male,Consumer,Port Cory,Ajman,UAE,North,35883,14.78
+CUST-000362,Jason Haynes,33,Male,VIP,Gonzalezberg,Dubai,UAE,South,62496,65.64
+CUST-000363,Shannon Duncan,59,Male,VIP,Taylorhaven,Texas,USA,South,70491,71.39
+CUST-013161,Linda Peters,40,Non-Binary,Consumer,Port Kaylaview,Wales,UK,West,88321,35.94
+CUST-000364,Linda Thompson,45,Female,Premium,Johnshire,New York,USA,East,6754,51.59
+CUST-000365,Jennifer Floyd,52,Male,Premium,East Lisafort,Maharashtra,India,West,83058,75.6
+CUST-000366,Raymond Vaughn,65,Female,Consumer,Michaelside,Pennsylvania,USA,East,73572,52.14
+CUST-000367,Cole Garner,24,Female,Business,South Davidborough,Bavaria,Germany,South,76110,20.36
+CUST-000368,Sarah Scott,74,Male,Consumer,Port Justin,Ohio,USA,Central,43111,23.17
+CUST-000369,Barbara Banks,27,Male,Premium,Prestonfurt,Sharjah,UAE,North,80935,58.83
+CUST-000370,Emily Freeman,42,Male,Premium,Port Gary,Pennsylvania,USA,East,44723,53.03
+CUST-000371,Justin Welch,70,Male,Consumer,Sweeneyland,Uttar Pradesh,India,North,10870,29.47
+CUST-000372,Robert Salazar,58,Female,Consumer,Deniseview,North Carolina,USA,South,79850,23.19
+CUST-000373,Fernando Perez,45,Male,Consumer,Normanstad,California,USA,West,98529,40.57
+CUST-000374,Deanna Nelson,56,Female,Business,Jacksontown,New York,USA,East,16890,69.92
+CUST-000375,Brenda Sheppard,63,Female,Premium,East Garrettville,Ohio,USA,Central,13025,54.86
+CUST-000376,Jessica Stanley,39,Male,Premium,North Kellihaven,New York,USA,East,11412,24.23
+CUST-000377,Caleb Johns,66,Female,Consumer,Lake Sarahfurt,Northern Ireland,UK,West,41050,32.62
+CUST-000378,Dalton Montgomery,57,Male,VIP,Simsberg,Texas,USA,South,69542,40.02
+CUST-000379,Jerome Rojas,43,Female,VIP,Michellemouth,North Rhine,Germany,West,62911,39.27
+CUST-000380,Mary Johnson,47,Male,Premium,Amyberg,Tamil Nadu,India,South,91939,11.24
+CUST-000382,Tanner Pitts,21,Female,VIP,Reginafort,Ohio,USA,Central,71236,46.83
+CUST-000383,Amber Garza,32,Female,Consumer,Michaelview,Florida,USA,South,20911,42.71
+CUST-000384,Alexandra Fowler,54,Female,Consumer,West Justin,Texas,USA,South,70637,14.68
+CUST-000385,Jeremy Davis,53,Female,Consumer,Evanschester,Sharjah,UAE,North,38894,5.72
+CUST-000386,Kevin Smith,70,Male,Consumer,Jacobside,Gujarat,India,West,57793,79.11
+CUST-000387,Alan Weeks,59,Male,Consumer,Claytonbury,North Carolina,USA,South,34970,24.11
+CUST-000389,Carla Robles,56,Female,Consumer,East Keith,Baden-WÃ¼rttemberg,Germany,South,83979,8.53
+CUST-000390,Ralph Martin,74,Male,Business,Lopeztown,California,USA,West,20443,39.28
+CUST-000391,Christian Garrett,36,Female,Premium,North Julian,Georgia,USA,South,16890,72
+CUST-000392,Robert Castaneda,46,Female,Consumer,North Edward,Dubai,UAE,South,65195,43.22
+CUST-000393,Stanley Chavez,74,Female,Premium,Boltonmouth,Georgia,USA,South,91849,74.52
+CUST-000394,Brandon Nichols,73,Female,Consumer,North Joseph,Texas,USA,South,51936,71.78
+CUST-000395,Jennifer Acosta,22,Male,Consumer,Port John,California,USA,West,50515,25.93
+CUST-000397,Jeff Fisher,20,Female,Consumer,South Jill,Pennsylvania,USA,East,12816,10.58
+CUST-000398,Lacey Rivera,61,Male,Business,Priceport,Pennsylvania,USA,East,42845,75.85
+CUST-000399,Charles Harrison,68,Male,Premium,West Timothyport,North Carolina,USA,South,26548,51.89
+CUST-000400,Maria Martinez,36,Female,Consumer,North Joel,Georgia,USA,South,57407,77.06
+CUST-000401,John Vang,37,Female,Consumer,Brendafurt,California,USA,West,32363,56.63
+CUST-000402,Adriana Hendrix,36,Female,Consumer,Barkerberg,Dubai,UAE,South,49180,45.37
+CUST-000403,Eric Chandler,34,Female,Consumer,Davismouth,Illinois,USA,Central,82438,14.69
+CUST-000404,Michael Williams,47,Female,Consumer,Lake Amanda,England,UK,North,14577,45.78
+CUST-000405,Mark Jackson,31,Male,Premium,Lindamouth,Pennsylvania,USA,East,96601,15
+CUST-000406,Albert Williams,47,Female,Consumer,Jenniferview,Illinois,USA,Central,5676,31.02
+CUST-000407,Kelli Wright,26,Female,Premium,Amyfort,Pennsylvania,USA,East,25375,48.24
+CUST-000408,Brian Kelly,36,Male,Consumer,Jessicaview,Northern Ireland,UK,West,78971,61.29
+CUST-000409,David Hall,27,Male,Premium,New Ericport,North Carolina,USA,South,35018,43.33
+CUST-000410,James Norris,35,Female,Premium,Grosstown,Michigan,USA,Central,81730,54.08
+CUST-000411,Todd Kim,66,Female,Premium,West Jennifer,British Columbia,Canada,West,86784,58.85
+CUST-000412,Ashley Stephens,24,Male,Consumer,New Felicia,Illinois,USA,Central,72782,48.59
+CUST-000413,Robin Spencer,26,Male,Business,Davidsonville,Tamil Nadu,India,South,13117,23.57
+CUST-000414,Amber Gibson,45,Female,Consumer,East Morgan,Quebec,Canada,East,26987,71.68
+CUST-000415,Melissa Parsons,19,Female,Consumer,New Darlenefurt,Wales,UK,West,86736,60.24
+CUST-000416,Tammy Fuentes,55,Male,Consumer,Brandonbury,Lower Saxony,Germany,North,79924,61.05
+CUST-000417,Eric Campbell,48,Female,Consumer,Lake Travis,Illinois,USA,Central,10981,28.21
+CUST-000418,Alexandra Jones,29,Female,Consumer,Angelachester,North Rhine,Germany,West,48875,53.08
+CUST-000419,Daniel Lee,34,Male,Premium,Allisonland,Scotland,UK,North,40334,50.55
+CUST-000420,Tracy Hanson,72,Female,Consumer,North Jessicaside,Pennsylvania,USA,East,51007,78.99
+CUST-000421,Jennifer Smith,68,Male,Consumer,New Colleen,Alberta,Canada,Central,23949,68.29
+CUST-000422,Taylor Fowler,67,Male,Premium,Port Daniellestad,Tamil Nadu,India,South,88908,13.93
+CUST-011608,Laura Brown,53,Non-Binary,Consumer,Batesmouth,Florida,USA,South,22637,65.2
+CUST-000423,Christian Lewis,29,Female,Consumer,East Lauraside,Illinois,USA,Central,53133,70.83
+CUST-000424,Jake Fox,27,Male,Consumer,Mahoneymouth,Texas,USA,South,72601,35.84
+CUST-000425,Angela Grant,27,Male,Consumer,Robertchester,New York,USA,East,95641,69.97
+CUST-000426,Stephen Ortega,41,Female,Consumer,South Katie,North Rhine,Germany,West,98094,10.1
+CUST-000427,William Sandoval,71,Male,Consumer,Moyertown,Ohio,USA,Central,95700,11.86
+CUST-000428,Victoria Nguyen,63,Female,Premium,New Derekport,North Carolina,USA,South,1361,28.46
+CUST-000429,Marcus Allen,52,Female,Premium,Andrewview,Abu Dhabi,UAE,South,73070,21.94
+CUST-000430,Jonathan Nixon,45,Female,Consumer,North Benjamin,North Rhine,Germany,West,47117,65.87
+CUST-000431,Austin Mitchell,52,Female,Business,East Jonathan,Dubai,UAE,South,39862,68.88
+CUST-000432,Kevin Walker,30,Male,Premium,Lake Chris,Wales,UK,West,43059,73.63
+CUST-000433,William Duncan,50,Male,Premium,New Dawnton,Illinois,USA,Central,96287,5.16
+CUST-000434,Eric Baker,73,Male,VIP,Port Matthewchester,Texas,USA,South,55095,47.7
+CUST-000435,Christopher Ross,59,Female,Consumer,Lake Denise,Michigan,USA,Central,79445,38.7
+CUST-000436,Laura Thompson,62,Male,Consumer,Brownhaven,Georgia,USA,South,5898,29.21
+CUST-000437,Lindsey James,67,Male,Consumer,Waynebury,North Carolina,USA,South,20580,39.13
+CUST-000438,Sarah Martinez,23,Female,Premium,Maddoxshire,California,USA,West,66656,65.6
+CUST-000439,Sarah Walters,39,Female,Consumer,Hernandezmouth,Michigan,USA,Central,11320,42.47
+CUST-000440,Luis Cunningham,66,Female,Consumer,Bakerfurt,Ohio,USA,Central,66275,7.58
+CUST-000441,Brent Dennis,55,Male,Consumer,South Anita,British Columbia,Canada,West,64445,27.24
+CUST-000442,Christopher Reynolds,32,Male,Premium,East Charles,England,UK,North,56870,17.25
+CUST-000443,Thomas Mcgee,71,Female,Consumer,North Emilychester,North Carolina,USA,South,48377,55.02
+CUST-000444,Ryan Wolfe,33,Male,VIP,Port Kevinstad,England,UK,North,81270,67.11
+CUST-000445,Randall Duncan,41,Female,Premium,South Brady,Florida,USA,South,31104,21.49
+CUST-000446,Marcus Glass,24,Male,Consumer,North Jodibury,Georgia,USA,South,81897,75.72
+CUST-000448,Michael Flores,46,Female,Consumer,Lake Amanda,New York,USA,East,27213,39.8
+CUST-000449,Lorraine Lang,73,Male,Consumer,Deanberg,Tamil Nadu,India,South,91605,57.25
+CUST-000450,James Brooks,44,Male,Consumer,West Georgeport,Florida,USA,South,26806,6.62
+CUST-000451,Sara Melton,53,Female,Premium,South Dianatown,Scotland,UK,North,9230,14.63
+CUST-000452,Shannon Johnson,48,Male,Premium,Michelletown,Hesse,Germany,Central,38838,49.13
+CUST-000453,Amy Christensen,68,Male,Premium,South William,Texas,USA,South,93521,66.88
+CUST-000454,Holly Smith,26,Male,Business,East Jamesmouth,Ohio,USA,Central,73991,53.08
+CUST-000455,Kristina Williamson,29,Male,Consumer,New Kevin,Tamil Nadu,India,South,64717,73.54
+CUST-000456,Paul Nelson,20,Male,Premium,Gabriellestad,New York,USA,East,82451,54.67
+CUST-000457,Michelle Banks,55,Male,Consumer,Lisaview,North Carolina,USA,South,51248,55.02
+CUST-000458,Cory Stewart,33,Male,VIP,New Stacybury,Pennsylvania,USA,East,20385,71.81
+CUST-000460,Sara Smith,43,Male,VIP,South John,Illinois,USA,Central,20522,70.78
+CUST-000461,Phillip Moore,25,Male,Consumer,Shaneberg,England,UK,North,27601,24.07
+CUST-000462,Kevin Ferrell,71,Female,Consumer,Port Devin,Baden-WÃ¼rttemberg,Germany,South,90748,68.28
+CUST-002999,Pamela Briggs,74,Non-Binary,Consumer,North Ianborough,Florida,USA,South,84150,19.13
+CUST-000463,Matthew Long,48,Female,Premium,South Wendy,Ohio,USA,Central,19526,56.28
+CUST-000464,Susan Salazar,27,Female,Consumer,West Carlos,Illinois,USA,Central,70357,18.82
+CUST-000465,Ronald Edwards,39,Female,Consumer,Maryberg,Illinois,USA,Central,95800,44.41
+CUST-000466,Denise Carpenter,65,Female,Consumer,Aliport,North Rhine,Germany,West,58566,31.22
+CUST-000467,Janet Mills,44,Male,Premium,Edwinborough,Ohio,USA,Central,14495,51.92
+CUST-000468,Diana Cunningham,45,Female,VIP,Catherinebury,Northern Ireland,UK,West,78667,56.71
+CUST-000469,Stacy Wilson,58,Male,Premium,Christopherfort,North Carolina,USA,South,18076,69.4
+CUST-000470,Anthony Flores,18,Male,Consumer,Jackfurt,New York,USA,East,64915,29.64
+CUST-000471,Julie Underwood,23,Female,Premium,North Ricky,Northern Ireland,UK,West,2468,57.75
+CUST-000472,David Johnson,40,Female,Consumer,Lake Emily,Scotland,UK,North,27086,76.27
+CUST-017417,Jesse Mcdaniel,59,Non-Binary,Premium,East Kayla,North Carolina,USA,South,21233,65.12
+CUST-000473,Wayne Jacobs,37,Female,Business,Camachofort,Ohio,USA,Central,90660,7.51
+CUST-000474,Thomas Martin,47,Male,Premium,South Richard,Hesse,Germany,Central,5983,21.33
+CUST-000475,Sara Clements,61,Male,Consumer,Phillipshire,Pennsylvania,USA,East,78332,74.09
+CUST-000476,Katherine Jones,41,Female,Consumer,New Danielmouth,New South Wales,Australia,East,6060,53.44
+CUST-000477,Mark Ellis,71,Female,Consumer,Terrellton,North Carolina,USA,South,73599,67.45
+CUST-000478,Cathy Holloway,43,Male,Consumer,East Kellyfurt,Pennsylvania,USA,East,40419,78.81
+CUST-000480,Amanda Davidson,56,Female,VIP,Gallegosmouth,Illinois,USA,Central,12355,12.76
+CUST-000481,Natalie Sanchez,32,Male,Consumer,South Robert,England,UK,North,59599,45.93
+CUST-000482,Paul Hubbard,70,Female,Consumer,South Christopher,Northern Ireland,UK,West,42978,19.12
+CUST-000483,Kim Mitchell,65,Female,Premium,Lake Jessica,Georgia,USA,South,12453,43.61
+CUST-000484,Hannah Mckee,36,Female,Consumer,Christopherfurt,Michigan,USA,Central,95773,53.26
+CUST-000485,Jennifer Wilson,69,Female,Consumer,South Andrea,North Carolina,USA,South,6255,22.76
+CUST-000486,Angel Chavez,35,Male,Consumer,East Misty,Northern Ireland,UK,West,23945,55.78
+CUST-000487,Heather Meadows,61,Female,Consumer,Kylemouth,Michigan,USA,Central,38352,39.17
+CUST-020393,Danny Cole,23,Non-Binary,Consumer,Port Neilfort,Pennsylvania,USA,East,28947,69.13
+CUST-009265,Kylie Hunt,39,Non-Binary,Premium,Kennethfort,California,USA,West,13980,63.65
+CUST-020138,Kayla Barr,31,Non-Binary,Consumer,East Todd,Texas,USA,South,46317,6.53
+CUST-000488,Kayla Williams,33,Female,Consumer,East Adam,California,USA,West,33676,30.63
+CUST-002792,Courtney Wilson,22,Non-Binary,Consumer,Davisland,Alberta,Canada,Central,20118,54.84
+CUST-000489,Alexander Jimenez,19,Female,Business,Stephenstown,Scotland,UK,North,80190,78.92
+CUST-000490,Nicole Young,56,Male,Consumer,Chavezmouth,Queensland,Australia,North,10908,21.77
+CUST-000491,Carolyn Smith,54,Female,Consumer,Christineside,Ohio,USA,Central,27716,21.33
+CUST-000492,Brandon Hernandez,29,Male,Business,Benjaminton,Hesse,Germany,Central,87925,75.56
+CUST-000493,Belinda Morrison,34,Female,Premium,Samanthaton,Georgia,USA,South,14773,40.56
+CUST-000494,Robert Thompson,35,Male,Premium,Cherylshire,Victoria,Australia,South,74186,59.08
+CUST-000495,Gregory Gibson,32,Male,Premium,Sarahland,North Rhine,Germany,West,39730,27.47
+CUST-000496,Marcus Merritt,67,Male,Consumer,Port Ronaldside,Lower Saxony,Germany,North,9010,53.92
+CUST-000497,Kelly Taylor,68,Female,Consumer,Markchester,New York,USA,East,69267,48.47
+CUST-000498,Jason Clark,37,Female,Consumer,North Ashleyhaven,Abu Dhabi,UAE,South,11992,24.89
+CUST-000499,Timothy Barker,31,Female,Consumer,Ronaldmouth,Georgia,USA,South,34535,62.75
+CUST-000500,Alicia Carney,22,Male,Business,Sarashire,Ajman,UAE,North,65564,17.28
+CUST-000501,April Welch,20,Male,VIP,Mortonbury,North Carolina,USA,South,93376,33.37
+CUST-000502,Kelly Lee,47,Male,Consumer,North Stevenville,Florida,USA,South,97162,43.59
+CUST-000503,Melanie Marsh,68,Male,VIP,Gutierrezmouth,Sharjah,UAE,North,46330,26.11
+CUST-000504,Ann Walsh,71,Male,Premium,Lake Jamesport,Illinois,USA,Central,33848,74.66
+CUST-000505,Kristy Parker,35,Male,Consumer,Katieville,Texas,USA,South,90394,50.84
+CUST-000506,Mathew Foster,73,Male,Premium,Port Gregorymouth,Illinois,USA,Central,44795,10.3
+CUST-000507,Sandra Mendoza,23,Female,Consumer,Roblesberg,California,USA,West,63611,52.62
+CUST-000508,Eric Murray,41,Male,Premium,Stevenchester,Hesse,Germany,Central,97833,71.49
+CUST-000509,Brian Meyer,66,Female,Business,Angelatown,Texas,USA,South,27798,16.58
+CUST-000510,Barbara Rivera,53,Male,VIP,Carlberg,Ohio,USA,Central,37261,22.74
+CUST-000511,Mary Morgan,67,Male,Premium,Simsburgh,North Carolina,USA,South,75340,71.15
+CUST-000512,Catherine Lopez,64,Female,VIP,Port Kimberlyport,British Columbia,Canada,West,92941,35.51
+CUST-000513,Michaela Mckinney,32,Male,Business,Robertfort,Scotland,UK,North,31649,52.41
+CUST-000514,Nathan Gallegos,44,Male,Consumer,Javierport,Pennsylvania,USA,East,23440,36.7
+CUST-000515,Daniel Glover,58,Male,Consumer,North Scott,Manitoba,Canada,Central,3769,78.67
+CUST-000516,Lauren Stein,24,Female,Consumer,East Matthew,Florida,USA,South,63870,52.1
+CUST-000517,Jessica Mills,22,Female,Premium,Douglasville,Georgia,USA,South,68153,7.19
+CUST-000518,Erica Anderson,60,Male,Consumer,South Paulhaven,New York,USA,East,15683,52.01
+CUST-000519,Adam Randolph,33,Female,Consumer,West Steventon,California,USA,West,14014,14.8
+CUST-000520,Abigail Hopkins,19,Female,Consumer,Andrewport,North Rhine,Germany,West,84236,58.9
+CUST-000521,Patricia Flores,44,Female,Consumer,West Joshua,Scotland,UK,North,42332,21.33
+CUST-000522,Kendra Lambert,23,Female,Consumer,Edwardview,Ohio,USA,Central,15503,75.12
+CUST-000523,Alexis Dean,31,Female,Consumer,East Amyside,Michigan,USA,Central,42245,12.44
+CUST-000524,Joseph Harding,30,Male,Consumer,Audreyburgh,Illinois,USA,Central,9838,8.81
+CUST-000525,Larry Mcclain,69,Male,Premium,Williamstown,New South Wales,Australia,East,62201,36.42
+CUST-000526,Rebecca Williams,55,Male,VIP,Brownchester,Florida,USA,South,51870,31.91
+CUST-000527,Harold Carlson,66,Female,Consumer,Jensenport,New York,USA,East,44060,77.17
+CUST-000528,Lisa Marquez,20,Male,Premium,Port Kathyshire,Wales,UK,West,17775,55.51
+CUST-000529,Christopher Lang,46,Female,Consumer,Davisport,California,USA,West,90216,23.62
+CUST-000530,Deanna Miranda,65,Male,Business,Hallbury,California,USA,West,19338,65.04
+CUST-000531,Michelle Jensen,46,Male,Consumer,Philipmouth,Michigan,USA,Central,43068,22.57
+CUST-000532,Shawn Johnson,60,Male,Premium,Rodriguezfort,Pennsylvania,USA,East,60956,27.46
+CUST-000533,Megan Campbell,41,Male,VIP,Cassandraberg,England,UK,North,67078,16
+CUST-000534,Dakota Roth,20,Female,Consumer,West Angelaland,Northern Ireland,UK,West,40100,14.12
+CUST-000535,Amanda Morales,71,Male,Premium,Allenbury,Ohio,USA,Central,72321,65.82
+CUST-000536,Erik Olson,38,Female,Consumer,West Jaredshire,New York,USA,East,57012,7.78
+CUST-000537,Kristen Graham,45,Female,Consumer,Amybury,Queensland,Australia,North,23187,75.24
+CUST-000538,Elaine Miller,29,Female,Consumer,Wilsonmouth,New York,USA,East,43148,77.62
+CUST-000539,Angela Short,22,Male,Consumer,West Stephanie,Tamil Nadu,India,South,9624,16.24
+CUST-000541,Carmen Jennings,48,Female,Premium,Port Dwayneberg,Illinois,USA,Central,59873,6.08
+CUST-000542,Jeff Taylor,19,Female,Consumer,Gonzalezmouth,Baden-WÃ¼rttemberg,Germany,South,39787,45.65
+CUST-000543,Amanda Price,46,Female,Premium,Samanthachester,Baden-WÃ¼rttemberg,Germany,South,94583,14.42
+CUST-000544,Ashley Gentry,74,Female,Consumer,New Alanhaven,Texas,USA,South,53479,53.62
+CUST-000545,Toni Cooper,68,Female,Premium,West Rachelton,Pennsylvania,USA,East,611,11.28
+CUST-000546,Melanie Phelps,52,Female,Premium,Danielport,Pennsylvania,USA,East,4588,23.99
+CUST-000547,Jacqueline Hoover,64,Male,Business,Garrettfurt,Scotland,UK,North,53720,20.49
+CUST-005829,Joe Park,54,Non-Binary,Consumer,Stevensonland,Alberta,Canada,Central,75428,53.89
+CUST-000548,Patrick Gardner,57,Female,Consumer,South Don,California,USA,West,73301,45.97
+CUST-000549,Patrick Middleton,67,Male,Consumer,Mooreberg,Ohio,USA,Central,18101,77.23
+CUST-000550,Alexander Wong,49,Female,Consumer,Lake Nicole,North Carolina,USA,South,86736,12.64
+CUST-000551,Samuel Branch,40,Male,Consumer,East Dawnchester,Wales,UK,West,60273,64.17
+CUST-000552,Patricia Dominguez,53,Male,Consumer,Hansonmouth,North Carolina,USA,South,67271,62.24
+CUST-000553,Roger Wilkins,35,Male,Premium,Kellyburgh,Alberta,Canada,Central,56176,14.53
+CUST-000554,Cassandra Lane,33,Male,Consumer,Lake Walter,New York,USA,East,54350,68.99
+CUST-000555,Sara Johnston,32,Female,Business,North Ashleystad,Hesse,Germany,Central,15333,43.51
+CUST-000556,Betty Nixon,34,Male,Premium,East Jessicahaven,Florida,USA,South,98881,64.76
+CUST-010644,Kimberly Marshall,33,Non-Binary,Premium,Port Steven,Pennsylvania,USA,East,50006,39.1
+CUST-000557,Thomas Harmon,73,Male,VIP,New Pamelaland,Illinois,USA,Central,32643,67.4
+CUST-000558,Chloe Berger,35,Female,Premium,Lake Cynthiashire,Karnataka,India,South,41460,73.83
+CUST-000559,Jessica Fisher,23,Female,Consumer,South Shawnfort,Ohio,USA,Central,75731,13.01
+CUST-000560,Sandra Curry,27,Female,Premium,Keithton,Florida,USA,South,91602,17.79
+CUST-000561,Gary Williams,47,Male,Consumer,Bryanfort,Texas,USA,South,76279,45.81
+CUST-000562,Todd Martinez,57,Male,Premium,Lisatown,Florida,USA,South,38094,29.66
+CUST-000563,Christina Hill,65,Male,Consumer,Port Kristenview,North Carolina,USA,South,17873,61.96
+CUST-000564,Greg Vargas,19,Male,Consumer,Alexisville,Scotland,UK,North,79645,41.7
+CUST-000565,Jose Haynes,56,Male,Consumer,Lake Sean,Pennsylvania,USA,East,23490,60.65
+CUST-000566,Matthew Miller,32,Male,Premium,Whitehaven,North Rhine,Germany,West,4838,18.77
+CUST-000567,Mary Mullins,48,Male,Consumer,New Sarah,Victoria,Australia,South,20705,18.39
+CUST-000568,Scott Walsh,57,Male,Consumer,Townsendbury,Ohio,USA,Central,87095,48.75
+CUST-000569,Brian Baker,44,Male,Consumer,New Jessica,South Australia,Australia,South,45730,25.23
+CUST-000570,Kevin Reese,43,Female,Consumer,North Garyfurt,Ohio,USA,Central,62921,59.65
+CUST-012299,Thomas Thomas,37,Non-Binary,Consumer,North Joshua,Georgia,USA,South,41644,69.75
+CUST-000571,Erika Nixon,39,Male,Consumer,South Frances,Michigan,USA,Central,51628,79.96
+CUST-000572,Cheryl Pearson,48,Female,Premium,Smithmouth,Scotland,UK,North,50571,13.64
+CUST-000573,Jonathan Silva,32,Male,Premium,North Samanthastad,North Carolina,USA,South,57096,45.47
+CUST-000574,Emily Townsend,43,Male,Premium,Matthewview,Scotland,UK,North,13382,57.45
+CUST-000575,Amy Chambers,55,Female,Consumer,Mejiabury,Bavaria,Germany,South,96748,32.12
+CUST-000576,Gina Bell,25,Female,Consumer,Ericaburgh,Bavaria,Germany,South,41561,43.42
+CUST-000577,Christine Brown,71,Male,Consumer,North Roberthaven,Abu Dhabi,UAE,South,14120,55.45
+CUST-000578,Susan Miller,20,Male,Consumer,Johnathanton,North Carolina,USA,South,3607,7.44
+CUST-000579,Ashlee Coffey,38,Female,Premium,New Danielle,Dubai,UAE,South,93309,42.01
+CUST-000580,Donna Jones,69,Male,Consumer,South Diana,Michigan,USA,Central,85423,24.1
+CUST-000581,Heather Contreras,31,Male,Premium,Lake Jackport,New York,USA,East,61705,53.72
+CUST-000582,Kimberly Reyes,35,Male,Consumer,Livingstonview,Scotland,UK,North,56466,67.73
+CUST-000583,Gregory Jones,51,Female,VIP,Jonathanland,California,USA,West,36845,47.88
+CUST-000584,Travis Thomas,19,Male,Consumer,Wendyview,New York,USA,East,35191,13.72
+CUST-000585,Jennifer Garcia,45,Male,Consumer,New Philip,New York,USA,East,85105,32.01
+CUST-000586,Andrew Jimenez,41,Male,Premium,Robinsonville,North Carolina,USA,South,58379,53.21
+CUST-000588,Isabel Conway,35,Female,Consumer,North Elizabethview,Pennsylvania,USA,East,20372,57.75
+CUST-000589,Ryan Anthony,40,Female,Consumer,New Jasminefort,Texas,USA,South,63171,62.55
+CUST-000590,Lisa Olson,59,Male,Consumer,New Jeremiahfurt,Illinois,USA,Central,90843,8.84
+CUST-000591,Brian Shea,59,Female,Consumer,Mathewport,Scotland,UK,North,53010,74.87
+CUST-000592,Maureen Hodges,50,Female,Consumer,West Amandamouth,Pennsylvania,USA,East,11046,33
+CUST-000593,Benjamin Cruz,74,Female,Consumer,Deborahburgh,Ohio,USA,Central,73177,65.7
+CUST-000594,Crystal Howard,56,Male,Consumer,West Heather,Wales,UK,West,14495,78.95
+CUST-000595,Austin Johnson,35,Male,Consumer,Lake Samuelborough,Michigan,USA,Central,18843,5.3
+CUST-000596,Dawn Porter,61,Male,VIP,South Paul,Pennsylvania,USA,East,71352,53.32
+CUST-000597,Matthew Morgan,28,Male,Premium,Levytown,Illinois,USA,Central,5356,21.16
+CUST-000598,Shelby Berg,51,Female,Premium,South Davidhaven,Scotland,UK,North,60580,50.5
+CUST-000599,Benjamin Thomas,65,Male,Consumer,Lake Beth,Michigan,USA,Central,9942,46.76
+CUST-000600,Jacqueline Anderson,56,Male,Consumer,South Rebeccaton,Michigan,USA,Central,32309,35.02
+CUST-000601,Lori Davis,68,Male,Premium,Lake Brendan,Victoria,Australia,South,40784,79.31
+CUST-000602,Danny Larson,65,Male,Consumer,Port Brittany,British Columbia,Canada,West,14438,78.11
+CUST-000603,Matthew Huff,28,Female,VIP,North Linda,Florida,USA,South,56365,30.57
+CUST-000604,Derrick Copeland,61,Female,Business,Nguyenshire,Texas,USA,South,72051,9.92
+CUST-000605,Matthew Martinez,50,Female,Premium,Port Brandon,Uttar Pradesh,India,North,23235,51.65
+CUST-000606,Mitchell Martin,50,Female,VIP,Port Robert,Texas,USA,South,91765,47.2
+CUST-000607,Kylie Chen,44,Male,Consumer,New Billy,Ohio,USA,Central,13603,15.62
+CUST-000608,Christopher Smith,34,Male,Consumer,Stricklandtown,Uttar Pradesh,India,North,64328,15.71
+CUST-000610,Heather Sparks,20,Male,Premium,Schwartzborough,California,USA,West,19255,28.36
+CUST-000611,Danielle Mills,28,Female,Premium,Allenburgh,Florida,USA,South,80525,17.27
+CUST-000612,Heather Carlson,25,Male,Consumer,Salazarland,Texas,USA,South,82708,44.45
+CUST-000613,Margaret Turner,61,Female,Consumer,Smithbury,Queensland,Australia,North,25654,59.63
+CUST-000614,David Moreno,46,Male,Premium,New Michaelside,Maharashtra,India,West,67025,48.29
+CUST-000615,Jeffrey Townsend,38,Male,Premium,West Brian,Northern Ireland,UK,West,15270,32
+CUST-000616,Laura Jennings,37,Male,Consumer,Jimenezburgh,Pennsylvania,USA,East,88337,76.31
+CUST-000617,Sandra Brown,20,Female,Consumer,Justinchester,Alberta,Canada,Central,33450,78.42
+CUST-000618,Matthew Trujillo,71,Male,Consumer,Williamston,Pennsylvania,USA,East,70933,14.43
+CUST-000619,Gregory Floyd,18,Male,Consumer,Robertsonland,North Carolina,USA,South,31342,23.56
+CUST-000620,Jennifer Watkins,30,Female,VIP,Robertmouth,England,UK,North,30655,66.89
+CUST-000621,Kimberly Nguyen,24,Male,Premium,East Joanborough,Abu Dhabi,UAE,South,49722,58.23
+CUST-000622,Patricia Jones,56,Female,Premium,Brownchester,Georgia,USA,South,19498,74.06
+CUST-000623,Javier Lynch,65,Male,Business,South Nathaniel,Maharashtra,India,West,60497,28.34
+CUST-000624,Jennifer Chen,72,Male,Consumer,Jamesberg,California,USA,West,4707,40.24
+CUST-000625,Heather Brown,46,Male,Premium,North Melissa,Hesse,Germany,Central,60607,42.76
+CUST-000626,Robert Wolf,50,Female,Consumer,West Cassandra,England,UK,North,84124,75.16
+CUST-000627,Stephanie Whitehead,65,Female,Premium,North Robert,New York,USA,East,68890,48.61
+CUST-000629,Tracy Forbes,42,Female,Premium,East Mark,South Australia,Australia,South,76452,43.13
+CUST-000630,Jessica Fitzgerald,62,Male,Consumer,New Rachel,British Columbia,Canada,West,55259,53.66
+CUST-000631,Jeffrey Pennington,69,Female,Business,Quinnhaven,Northern Ireland,UK,West,4907,25.84
+CUST-000632,Tina Williams,44,Male,VIP,South Tylerland,Pennsylvania,USA,East,73703,56.32
+CUST-000633,Ronald Foster,46,Female,Premium,Dodsonberg,Tamil Nadu,India,South,47477,44.2
+CUST-000634,Karen Steele,25,Male,Business,North Timothyport,New York,USA,East,21708,8.58
+CUST-000635,Kenneth Holland,61,Male,Consumer,South Stevenberg,Texas,USA,South,92662,28.33
+CUST-000636,Jacqueline Hodge,65,Male,Premium,Courtneytown,Victoria,Australia,South,82723,42.88
+CUST-000637,Richard Clarke,61,Male,Consumer,Alyssaport,Pennsylvania,USA,East,56324,37.71
+CUST-000638,Chad Barry,22,Female,Consumer,Port Gail,Lower Saxony,Germany,North,81825,49.31
+CUST-000639,Karen Wolfe,39,Female,Consumer,New Sierrastad,Illinois,USA,Central,7259,10.66
+CUST-000640,Nicole Fitzgerald,23,Female,Consumer,West Michaelside,Florida,USA,South,92890,14.46
+CUST-000641,Daniel Diaz,33,Female,Consumer,East Tina,England,UK,North,31779,54.26
+CUST-000642,Carl Fletcher,31,Female,Business,Port Julie,Michigan,USA,Central,30049,41.32
+CUST-000643,Amber Banks,48,Male,Consumer,Ramirezland,Northern Ireland,UK,West,49366,12.1
+CUST-000644,Luke Hurst,71,Male,Consumer,South Jenniferside,New South Wales,Australia,East,38808,51.16
+CUST-000645,Michael Tucker,20,Male,Business,East Patriciamouth,England,UK,North,11944,56.83
+CUST-000646,Shannon Richardson,47,Female,VIP,Susanland,Texas,USA,South,14835,9.15
+CUST-000647,Christopher Hurst,61,Male,Business,South Edward,Michigan,USA,Central,27273,59.47
+CUST-000648,Fred Rodriguez,49,Female,Business,Robertside,Scotland,UK,North,17806,58.55
+CUST-000649,Abigail Burton,51,Female,Consumer,West Jaimetown,England,UK,North,30952,61.22
+CUST-000650,Thomas Fisher,57,Female,Premium,Robertmouth,New York,USA,East,86452,5.75
+CUST-000651,Mary Stone,23,Male,Consumer,Ellisshire,Texas,USA,South,17796,67.75
+CUST-000652,Debbie Nguyen,66,Male,Premium,Jeremystad,Texas,USA,South,38268,22.87
+CUST-000654,Rachel Parker,59,Female,Consumer,Ianburgh,Georgia,USA,South,93314,40.58
+CUST-000655,Kayla Williams,28,Male,Consumer,East John,England,UK,North,5894,46.97
+CUST-000656,Sandra Joseph,30,Female,Consumer,Greenburgh,Northern Ireland,UK,West,27391,63.71
+CUST-000657,Heather Estrada,29,Male,VIP,Tiffanyberg,Ohio,USA,Central,49379,52.29
+CUST-000658,Victoria Andrews,48,Female,Consumer,Davidtown,Sharjah,UAE,North,53527,21.92
+CUST-000659,Anna Johnson,28,Male,Premium,Reillyberg,Karnataka,India,South,1063,73.08
+CUST-000660,Shane Cantrell,38,Male,Consumer,Deborahport,British Columbia,Canada,West,62617,68.12
+CUST-000661,Sarah Mack,19,Male,Consumer,Port Annette,Georgia,USA,South,58448,21.53
+CUST-000662,Tara Payne,74,Male,VIP,Mcculloughberg,Scotland,UK,North,89368,39.5
+CUST-000663,Paula Montes,36,Female,Premium,Williamsonbury,Dubai,UAE,South,58955,30.23
+CUST-000664,Matthew Rodriguez,47,Female,Premium,New Alicia,Texas,USA,South,36929,42.71
+CUST-000665,Andrea Parker,35,Female,Consumer,Rhodesland,Hesse,Germany,Central,67582,41.28
+CUST-000666,Michael Nguyen,18,Male,Premium,Lake Michaelberg,Baden-WÃ¼rttemberg,Germany,South,94343,32.47
+CUST-000667,James Miller,72,Male,VIP,Alexanderstad,Florida,USA,South,46553,49.52
+CUST-000668,Preston Henry,42,Male,Consumer,East Jessicamouth,England,UK,North,97694,66.41
+CUST-000669,Melissa Wood,38,Female,Consumer,Frankchester,North Carolina,USA,South,96000,47.16
+CUST-000670,Kyle Griffin,37,Male,Premium,East Jaredfort,North Carolina,USA,South,69353,78.11
+CUST-000671,Victoria Lara,63,Female,Consumer,Davischester,Michigan,USA,Central,84230,47.67
+CUST-000672,Peggy Taylor,42,Female,VIP,Pageberg,Western Australia,Australia,West,26618,42.64
+CUST-000673,Valerie Jones,39,Male,Consumer,Williamsport,Texas,USA,South,77205,19.33
+CUST-000674,Robin Perry,44,Male,Premium,Walkertown,California,USA,West,20689,51.22
+CUST-000675,Jacob James,66,Female,Consumer,Martinezport,Michigan,USA,Central,55178,23.9
+CUST-000676,Kevin Hansen,46,Female,Premium,North David,Michigan,USA,Central,36836,75.83
+CUST-000677,Jose Blanchard,28,Female,Consumer,Biancashire,New York,USA,East,57657,66.39
+CUST-012397,Harry Knox,60,Non-Binary,Consumer,Crosbyhaven,Florida,USA,South,4398,18.75
+CUST-000678,Trevor Arellano,53,Female,VIP,Mccannville,Georgia,USA,South,49417,62.31
+CUST-000679,Miranda Burton,62,Male,Consumer,Franciscoton,Scotland,UK,North,19655,54.71
+CUST-000680,William Johnston,42,Male,Premium,West Frank,Florida,USA,South,36240,13.49
+CUST-000681,Luis Johns,23,Female,VIP,Brandonport,California,USA,West,69918,17.88
+CUST-000682,Michael Fields,29,Male,Premium,Port Courtney,Texas,USA,South,12888,37.86
+CUST-000683,Danielle Jones,53,Male,Consumer,Moniqueport,Scotland,UK,North,36081,52.95
+CUST-000684,Carol Jackson,41,Male,Consumer,New Bettyberg,Wales,UK,West,2191,35.53
+CUST-000685,Gina Barker,19,Female,Consumer,Jenkinsburgh,Bavaria,Germany,South,13925,72.11
+CUST-000686,Derrick Campbell,28,Male,VIP,Port Penny,Western Australia,Australia,West,80904,56.43
+CUST-003327,Jeffery Gordon,64,Non-Binary,Business,Jessehaven,Bavaria,Germany,South,97821,9.04
+CUST-000687,Hannah Cisneros,67,Male,Consumer,South Stevenland,Pennsylvania,USA,East,15779,35.66
+CUST-000688,Lori Mclean,19,Male,Consumer,Baileystad,Ohio,USA,Central,18721,29.04
+CUST-000689,Lisa Preston,59,Female,Consumer,Geraldport,North Carolina,USA,South,4270,65.63
+CUST-000690,Julie Wilson,38,Female,Premium,Port Heather,New South Wales,Australia,East,90684,29.9
+CUST-000691,Jeremy Martinez,39,Male,Consumer,North Roger,Lower Saxony,Germany,North,15144,53.48
+CUST-000692,Chris Hampton,53,Male,Consumer,Williamsville,Pennsylvania,USA,East,4799,69.41
+CUST-000693,Laura Palmer,41,Female,Consumer,South Davidview,Alberta,Canada,Central,6173,24.58
+CUST-000694,Carl Contreras,18,Male,Consumer,Port Davidborough,Quebec,Canada,East,77519,57.06
+CUST-000695,Rachel Lopez,71,Male,Consumer,Anthonyberg,Michigan,USA,Central,98306,10.46
+CUST-000696,Shelly Rush,59,Male,VIP,Michaelhaven,England,UK,North,95994,47.14
+CUST-000697,Chloe Wagner,49,Female,Premium,North Loritown,Michigan,USA,Central,69816,33.69
+CUST-000698,Jay Lee,34,Female,Consumer,Georgeside,Wales,UK,West,1068,27.71
+CUST-000699,Teresa Garcia,51,Female,Consumer,New Melissa,Hesse,Germany,Central,62722,23.34
+CUST-000700,Michael Lawrence,57,Male,Consumer,Nunezville,Illinois,USA,Central,24205,21.37
+CUST-000701,Mary Zavala,59,Female,Consumer,Lewisbury,Georgia,USA,South,53923,37.83
+CUST-000702,Daniel Rollins,24,Male,VIP,South Danielberg,Michigan,USA,Central,65488,71.66
+CUST-000703,Kathryn Bush,71,Male,Consumer,North Markville,California,USA,West,50935,30.3
+CUST-000704,Justin Burke,50,Female,Consumer,Gloriamouth,Illinois,USA,Central,30106,5.83
+CUST-000705,Angela Roberts,27,Male,Premium,Lopezland,New York,USA,East,62848,75.78
+CUST-000706,Sheila Richardson,35,Female,Consumer,Lake Travisville,Michigan,USA,Central,52453,62.32
+CUST-017332,Samuel Barrett,72,Non-Binary,Consumer,Port Lauratown,Alberta,Canada,Central,69990,77.04
+CUST-000707,Brittany Garcia,26,Female,Consumer,North Douglasfurt,Ontario,Canada,East,91600,79.59
+CUST-000708,Matthew Larson,38,Male,Business,North Michael,Wales,UK,West,26595,59.37
+CUST-000709,Victor Hubbard,39,Female,Consumer,Martinezchester,California,USA,West,95554,77.22
+CUST-000710,Thomas Morrison,44,Female,Business,Katelynfurt,Illinois,USA,Central,47175,26.51
+CUST-000711,Dylan Gibson,66,Female,Consumer,Archerhaven,England,UK,North,37055,77.94
+CUST-000712,Sherri Johnson,46,Female,Premium,West Tracybury,Illinois,USA,Central,82862,24.82
+CUST-000713,Patrick Shelton,53,Male,Premium,Port Carlostown,British Columbia,Canada,West,23975,17.35
+CUST-000714,Kathleen Guerrero,33,Female,Consumer,West Christy,Texas,USA,South,13127,28.45
+CUST-000715,Ebony Henry,27,Male,Consumer,Sparksborough,New York,USA,East,38978,42.74
+CUST-000716,Andres Gallagher,21,Male,Premium,Amyside,Georgia,USA,South,72147,75.59
+CUST-000717,Shannon Farrell,63,Female,VIP,Beardville,Illinois,USA,Central,50784,27.76
+CUST-000718,Angela Dalton,18,Male,Consumer,Stevenston,England,UK,North,23683,24.1
+CUST-000719,Ryan Edwards,40,Male,Consumer,Nicoleburgh,Georgia,USA,South,64920,9.28
+CUST-000720,Emily Keller,28,Female,Consumer,Freemanville,Pennsylvania,USA,East,75061,64.13
+CUST-000721,Brian Baker,34,Female,Consumer,Alvarezburgh,North Carolina,USA,South,66913,28.74
+CUST-000722,Luke Johnson,22,Male,Premium,Jensenstad,California,USA,West,37782,65.57
+CUST-000723,Brandy Hubbard,19,Male,Business,East Marystad,New York,USA,East,97763,69.46
+CUST-000724,Victoria Jenkins,26,Female,Business,Oscarchester,Hesse,Germany,Central,45739,62.77
+CUST-000725,Larry Miller,39,Male,Consumer,Lake Johnbury,Baden-WÃ¼rttemberg,Germany,South,85446,21.02
+CUST-000727,Andrew Nguyen,61,Female,Consumer,Barrettchester,New South Wales,Australia,East,74956,32.5
+CUST-000728,Zachary Fisher,28,Male,Business,Lake Terrytown,Uttar Pradesh,India,North,41987,17.52
+CUST-000729,Nicholas Myers,27,Female,Consumer,Port Tracyborough,California,USA,West,44536,67.81
+CUST-000730,Tyler Cain,72,Male,Consumer,Garrettport,California,USA,West,48123,22.01
+CUST-000731,Tara Harris,65,Male,Premium,Port Melissaborough,England,UK,North,38165,13.04
+CUST-000732,Joseph Evans,46,Female,Business,Ballardland,Florida,USA,South,94572,52.54
+CUST-000733,Megan Davis,43,Male,VIP,Joshuashire,British Columbia,Canada,West,70108,22.54
+CUST-000734,Thomas Clark,53,Male,Consumer,Lake Madisonhaven,North Carolina,USA,South,39810,48.36
+CUST-000735,Ryan Fernandez,45,Male,Premium,South Richard,Texas,USA,South,82416,30.22
+CUST-000736,Zachary Powers,51,Female,Consumer,North Courtney,Florida,USA,South,68163,19.33
+CUST-000737,Michelle Ray,57,Female,Consumer,Lake Suzanne,Georgia,USA,South,97783,10.63
+CUST-000738,Sharon Adams,21,Male,Business,Michaelton,Karnataka,India,South,68955,20.52
+CUST-000739,James Ford,62,Female,Premium,East Julie,Georgia,USA,South,39858,43.3
+CUST-000740,Megan Jenkins,46,Female,Consumer,Lake Jameschester,North Carolina,USA,South,35488,72.22
+CUST-000741,Madison Lucas,57,Male,Consumer,Gloriabury,Ohio,USA,Central,53698,22.23
+CUST-000742,John Hernandez,36,Female,Premium,East Lauraport,Wales,UK,West,61339,62.4
+CUST-000743,Todd Esparza,39,Male,VIP,Lucaston,Hesse,Germany,Central,26976,41.23
+CUST-000744,Erik Taylor,38,Male,Business,Kristineview,Pennsylvania,USA,East,86834,53.63
+CUST-000745,Andrea Newman,63,Male,Business,Lake Toddtown,New York,USA,East,7752,51.15
+CUST-000746,Michele Miller,64,Female,Consumer,Michellechester,Quebec,Canada,East,48137,68.79
+CUST-000747,Emily Blackwell,21,Female,Consumer,Hahnberg,Scotland,UK,North,31439,26.13
+CUST-000748,Daniel Navarro,65,Female,Consumer,New Elizabethshire,Illinois,USA,Central,69347,37.03
+CUST-000749,Johnathan Wilkerson,36,Male,Consumer,New David,North Carolina,USA,South,41580,47.7
+CUST-000750,Mark Silva,19,Female,VIP,Shafferbury,California,USA,West,55927,70.04
+CUST-000751,Jeffery Rodriguez,65,Male,Premium,West Scott,New York,USA,East,33833,15.24
+CUST-000752,Michelle Brown,30,Female,Premium,Hollyville,Dubai,UAE,South,41983,23.22
+CUST-000753,Amy Wells,60,Male,VIP,West Natasha,Illinois,USA,Central,19494,31.99
+CUST-000754,Michael Baldwin,33,Male,Consumer,Andrewton,Illinois,USA,Central,97422,43.17
+CUST-000755,Eileen Everett,71,Male,Premium,West Angela,Karnataka,India,South,41037,27.36
+CUST-000756,Danielle Haynes,40,Female,Premium,New Michellemouth,Ohio,USA,Central,51418,40.31
+CUST-000757,Alan Yu,69,Male,Premium,Kevinbury,Illinois,USA,Central,39484,68.74
+CUST-000758,Jason Zamora,61,Male,VIP,Welchchester,Northern Ireland,UK,West,4941,62.84
+CUST-000759,Joshua Miller,74,Female,Premium,Ruizchester,North Carolina,USA,South,44111,31.45
+CUST-000760,Jennifer Mcdowell,26,Female,Consumer,Port Ethanview,Pennsylvania,USA,East,66867,40.3
+CUST-000761,Carl Fisher,33,Male,VIP,Shawntown,Ontario,Canada,East,7329,31.16
+CUST-004898,Danielle White,53,Non-Binary,Business,New Juan,Bavaria,Germany,South,52749,59.86
+CUST-000762,Richard Fuller,20,Male,Premium,Gibbsberg,South Australia,Australia,South,904,55.03
+CUST-000763,John Reeves,20,Female,Consumer,Barbaraville,Lower Saxony,Germany,North,21187,54.6
+CUST-000764,Laura Flores,28,Female,Consumer,Port Brooke,Lower Saxony,Germany,North,54281,33.26
+CUST-000765,Glenn Watkins,52,Female,Premium,Russoberg,Illinois,USA,Central,34668,23.65
+CUST-000766,Robert White,26,Female,Consumer,Laurenborough,Georgia,USA,South,11563,42.82
+CUST-000767,Andrew Johnson,38,Male,Consumer,Duffyshire,Queensland,Australia,North,29924,72.06
+CUST-000768,Jose Christian,34,Female,Business,North Terri,Hesse,Germany,Central,26488,64.45
+CUST-000769,Christopher Richardson,57,Male,Premium,South Christineview,Illinois,USA,Central,20063,51.27
+CUST-000770,Margaret Snyder,41,Male,Consumer,North Jenniferchester,Scotland,UK,North,59969,48.93
+CUST-000771,Keith Snyder,58,Male,Business,Lake James,Manitoba,Canada,Central,35392,79.76
+CUST-000772,Jason Holloway,65,Female,Premium,South Melissa,England,UK,North,79155,34.61
+CUST-000773,Anthony Cherry,26,Male,Consumer,South Henry,Karnataka,India,South,19630,59.71
+CUST-000774,Mike Sutton,66,Female,Consumer,New Shannon,New York,USA,East,33048,67.21
+CUST-000775,Monica Mccann,58,Female,Consumer,Millerfort,Georgia,USA,South,17960,13.98
+CUST-000776,Rodney Harper,50,Male,Consumer,Mcdanielfurt,Illinois,USA,Central,93359,39.51
+CUST-000777,Sarah Ruiz,32,Female,Premium,North Angelaton,Northern Ireland,UK,West,44129,14.83
+CUST-000778,Jon Harvey,72,Male,Consumer,Wendyton,California,USA,West,1203,74.34
+CUST-000779,Tammy Hansen,40,Male,Premium,Tiffanystad,Michigan,USA,Central,17833,10.58
+CUST-000780,Sarah Humphrey,59,Female,Business,West Geoffrey,Ohio,USA,Central,65098,70.58
+CUST-000781,Ryan Green,43,Female,Premium,North Logan,North Carolina,USA,South,70024,37.46
+CUST-000782,Monica Davenport,19,Female,Premium,Bradleyberg,Ohio,USA,Central,65933,51.39
+CUST-000783,Chloe Juarez,32,Male,Consumer,Saraport,Sharjah,UAE,North,35001,61.7
+CUST-000784,Leslie Vang,18,Male,Premium,Zacharychester,North Carolina,USA,South,22125,67.67
+CUST-000785,Dana Gonzales,35,Female,Business,New Melissa,Illinois,USA,Central,86670,29.12
+CUST-000786,Barry Green,31,Female,Consumer,East Brian,Northern Ireland,UK,West,24505,10.02
+CUST-000787,Scott Zhang,58,Male,Consumer,Grahamfort,Queensland,Australia,North,5847,59.03
+CUST-000788,Michelle Martinez,72,Male,Consumer,Ellisville,Scotland,UK,North,94841,64.08
+CUST-000789,Karen Carson,29,Female,Premium,East Mirandaburgh,Texas,USA,South,22559,47.89
+CUST-000790,Alicia Duncan,62,Male,VIP,New Whitney,Ohio,USA,Central,1041,35.75
+CUST-013700,Erica Clay,68,Non-Binary,Consumer,East Amanda,Georgia,USA,South,35782,30.57
+CUST-000791,Nathaniel Hickman,47,Female,Consumer,Knappbury,Illinois,USA,Central,65789,17.93
+CUST-000792,Steve Zimmerman,35,Male,Premium,West Erinville,Ohio,USA,Central,52165,17.16
+CUST-000793,Diane Rivera,49,Male,Consumer,Port Marcustown,Queensland,Australia,North,11126,78.81
+CUST-000794,Stacey Cooke,26,Male,Consumer,Gibsonview,Gujarat,India,West,78384,63.1
+CUST-000795,Justin Yates,69,Male,Premium,Lake Cindymouth,England,UK,North,43088,71.84
+CUST-000796,Raymond Thompson,62,Male,Premium,East Michelle,California,USA,West,84864,22.94
+CUST-000797,Paul Powell,38,Female,VIP,New Stephaniefurt,Michigan,USA,Central,12631,43.87
+CUST-000798,Jill Dorsey,32,Female,Premium,Davisborough,Texas,USA,South,21857,10.26
+CUST-000799,William Burns,35,Female,Premium,North Kenneth,Scotland,UK,North,57171,8.9
+CUST-000800,Rodney Avila,73,Male,Consumer,West Elizabeth,Bavaria,Germany,South,48664,72.87
+CUST-000801,Ronald Williams,60,Female,Premium,Alvarezshire,North Carolina,USA,South,79188,12.26
+CUST-000803,Gina Moore,46,Male,Premium,Teresabury,New York,USA,East,85384,62.84
+CUST-000804,Kelly Kim,27,Male,Consumer,Rosehaven,Florida,USA,South,11507,15.87
+CUST-000805,Rebecca Skinner,23,Female,Consumer,Evansberg,Pennsylvania,USA,East,90195,42.87
+CUST-000806,Charles Williams,65,Female,Consumer,Phillipston,Georgia,USA,South,72720,62.46
+CUST-000807,Donna Carroll,25,Male,Premium,New Rogerville,Wales,UK,West,61404,70.62
+CUST-000808,Kayla Smith,55,Male,Consumer,Michaelshire,Maharashtra,India,West,11218,23.96
+CUST-000809,Brandon Butler,24,Female,Business,Whiteburgh,Ohio,USA,Central,52006,72.69
+CUST-022800,Ellen Hanson,44,Non-Binary,VIP,South Theresa,Pennsylvania,USA,East,25353,27.1
+CUST-000810,Jacob Burgess,40,Male,Consumer,Leemouth,Ohio,USA,Central,99768,50.87
+CUST-000811,Amanda Smith,28,Male,Consumer,Matthewburgh,California,USA,West,28166,46.15
+CUST-000812,Heather Melton,32,Male,Consumer,Monicaville,Illinois,USA,Central,57359,72.13
+CUST-000813,Emily Vaughn,41,Female,Premium,North Georgefort,New York,USA,East,60815,30.74
+CUST-000814,Derek Lee,60,Male,Consumer,Turnerstad,New York,USA,East,91027,45.79
+CUST-000815,Timothy Thomas,48,Male,Premium,Ballardland,Texas,USA,South,16896,17.34
+CUST-000816,James Turner,42,Male,Business,Lake Taratown,Lower Saxony,Germany,North,27925,13.98
+CUST-000817,Darren Barrera,67,Female,Consumer,South Megan,Baden-WÃ¼rttemberg,Germany,South,71094,41.01
+CUST-000818,Michelle Richards,32,Male,VIP,Hernandezchester,Baden-WÃ¼rttemberg,Germany,South,3360,73.58
+CUST-000819,Brent Smith,67,Female,Consumer,Maynardfort,Northern Ireland,UK,West,3073,24.05
+CUST-000820,Beth Simon,73,Male,Consumer,West Ashley,England,UK,North,51846,24.22
+CUST-000821,William Hardy,23,Female,Consumer,Pettyfort,Florida,USA,South,97111,60.86
+CUST-000822,Andrew Ray,54,Male,Consumer,Benjaminfurt,California,USA,West,64215,31.62
+CUST-000823,Daryl Dean,22,Male,Consumer,Hallton,North Carolina,USA,South,69747,7.23
+CUST-000824,Evan Barber,27,Female,Consumer,West Patriciachester,California,USA,West,62542,61.88
+CUST-000825,Jeffrey Stout,64,Female,Consumer,Shanechester,Florida,USA,South,3228,71.08
+CUST-000826,Nicole Sharp,54,Male,Consumer,Cooperbury,Ohio,USA,Central,67037,26.26
+CUST-000827,Lauren Richard,64,Female,Business,Sandramouth,New York,USA,East,17692,46.06
+CUST-000828,Elizabeth Anderson,18,Female,Business,Moyerstad,Pennsylvania,USA,East,62409,16.89
+CUST-000829,Laura Hahn,60,Male,Consumer,West Hannah,Wales,UK,West,11798,37.27
+CUST-000830,Brandon Smith,53,Male,Consumer,East Catherine,England,UK,North,13726,24.25
+CUST-000831,Maria Kline,60,Male,Consumer,Torresborough,Hesse,Germany,Central,73485,77.51
+CUST-000832,Christina Martinez,32,Female,Consumer,Michaelburgh,Georgia,USA,South,23401,55.14
+CUST-000833,Kristen Hammond,71,Female,Consumer,Port Brycechester,Michigan,USA,Central,15439,70.07
+CUST-000834,Elizabeth Mccarthy,29,Female,Premium,South Jonathan,Ohio,USA,Central,45107,10.1
+CUST-000835,Kimberly Lynch,44,Female,Consumer,Paulahaven,Scotland,UK,North,79706,12.34
+CUST-000836,Gary Wilson,48,Male,Business,Lloydville,Alberta,Canada,Central,14380,43.89
+CUST-000838,Jean Gill,42,Female,Consumer,West Eric,Karnataka,India,South,38790,57.04
+CUST-000839,Deborah Cook,34,Female,Consumer,Oconnorville,Florida,USA,South,20724,40.31
+CUST-000840,Tara Hammond,60,Female,Premium,North Melinda,New York,USA,East,58055,6.01
+CUST-000841,Justin Jackson,33,Female,Premium,East Maryfort,California,USA,West,45238,78.87
+CUST-000842,Crystal Sanchez,62,Female,Consumer,Nathanchester,Scotland,UK,North,47771,25.22
+CUST-004423,Robert Ortiz,63,Non-Binary,Premium,Thompsonton,Sharjah,UAE,North,2077,29.87
+CUST-000843,Michael Johnson,61,Female,Consumer,Cobbberg,British Columbia,Canada,West,56707,32.99
+CUST-000844,Sherry Miller,26,Female,Business,Cranehaven,Pennsylvania,USA,East,89918,55.56
+CUST-000845,Bryan Malone,61,Male,Consumer,Port Alejandro,North Carolina,USA,South,68310,24.73
+CUST-000846,Tina Lloyd,41,Female,Premium,Richardburgh,California,USA,West,57395,11.69
+CUST-000847,Jennifer Edwards,62,Female,VIP,New Brian,Bavaria,Germany,South,83287,48.48
+CUST-000848,Cheryl Thomas,67,Male,Business,Robertside,California,USA,West,40389,26.47
+CUST-000849,Claudia Montgomery,24,Female,VIP,Alanview,Texas,USA,South,69679,45.24
+CUST-000850,Nicole Miller,45,Female,Consumer,Griffinborough,Baden-WÃ¼rttemberg,Germany,South,71859,6.38
+CUST-000851,Victoria Campbell,60,Male,Premium,Terryfurt,Texas,USA,South,26360,47.93
+CUST-000852,Katherine Moore,71,Female,Consumer,Peterberg,Illinois,USA,Central,68720,42.18
+CUST-000853,Marilyn Torres,41,Male,Consumer,New Andreahaven,New York,USA,East,45158,38.5
+CUST-000854,Brian Watson,29,Female,Premium,Port Amberview,California,USA,West,32133,69.8
+CUST-000855,Kenneth Doyle,20,Male,Premium,Benitezville,Pennsylvania,USA,East,96443,19.72
+CUST-000856,Vanessa Cunningham,22,Male,Consumer,Davidville,Wales,UK,West,59317,46.57
+CUST-000857,Kristen Espinoza,32,Male,Premium,Morganbury,Michigan,USA,Central,98249,54.93
+CUST-000858,John Murphy,35,Male,Consumer,West Kevin,Pennsylvania,USA,East,87915,66.32
+CUST-000859,Corey Dawson,18,Female,Consumer,Lake Nicholas,North Carolina,USA,South,97168,25.97
+CUST-000860,Pamela Alvarez,46,Female,Consumer,Port Kimberly,Texas,USA,South,60048,53.36
+CUST-000861,Brianna Stone,39,Female,Premium,Millerton,Ontario,Canada,East,56191,17.62
+CUST-000862,Dana Barajas,54,Male,Consumer,Millerhaven,Georgia,USA,South,53290,25.09
+CUST-000863,Drew Martinez,41,Female,Consumer,Wigginsshire,Michigan,USA,Central,65883,78.78
+CUST-000864,David Lewis,69,Male,Consumer,Dennischester,Illinois,USA,Central,21845,32.55
+CUST-000865,Mike Crane,74,Male,Premium,Andersonhaven,Victoria,Australia,South,69856,70.14
+CUST-000866,Keith Mills,29,Female,Consumer,Johnsonburgh,Northern Ireland,UK,West,73773,66.34
+CUST-000867,Kelly Johnson,23,Male,Premium,Rodriguezstad,New York,USA,East,75443,57.41
+CUST-000868,Brandon Shannon,69,Female,VIP,West Kevinstad,North Carolina,USA,South,40249,38.51
+CUST-000869,David Bailey,67,Male,Consumer,East Kristen,Scotland,UK,North,55781,58.73
+CUST-000870,Shaun Morgan,30,Female,Business,Jasonfort,Ohio,USA,Central,774,49.95
+CUST-000871,William Murray,24,Male,Consumer,South Timothyport,California,USA,West,74656,47.71
+CUST-000872,Mark Marsh,35,Male,Consumer,Alvarezberg,England,UK,North,18657,70.03
+CUST-000873,Amber Rubio,25,Male,Business,Contrerasberg,Michigan,USA,Central,95903,25.72
+CUST-000874,Jasmine Armstrong,55,Female,Consumer,Hughesfurt,Uttar Pradesh,India,North,44934,29.52
+CUST-000875,Anita Lee,43,Female,Consumer,Fitzgeraldland,North Carolina,USA,South,22208,42.04
+CUST-000876,Penny Martinez,73,Male,VIP,Annville,England,UK,North,84900,26.39
+CUST-000877,John Thornton,29,Female,Consumer,New Aimeefort,North Rhine,Germany,West,66382,59.09
+CUST-000878,Luke Chapman,59,Female,Consumer,North Joshua,Wales,UK,West,27476,50.95
+CUST-009675,Samuel Perry,53,Non-Binary,Consumer,Kellybury,Michigan,USA,Central,35393,33.02
+CUST-000879,Tina Weaver,50,Male,Consumer,Millerside,Alberta,Canada,Central,80042,25.42
+CUST-000880,Eric Farley,38,Male,Consumer,Atkinstown,Texas,USA,South,45059,68.03
+CUST-000881,Howard Reeves,38,Female,Consumer,Patrickland,California,USA,West,15527,34.53
+CUST-000882,Robert Nguyen,42,Female,Consumer,Douglasview,Hesse,Germany,Central,12248,61.13
+CUST-000883,James Goodwin,46,Male,Consumer,North Christina,Baden-WÃ¼rttemberg,Germany,South,43137,67.22
+CUST-000884,Paul Wilson,20,Male,Consumer,Petermouth,Texas,USA,South,19173,69.17
+CUST-000885,Timothy Russell,34,Female,Consumer,Davidville,California,USA,West,7300,43.09
+CUST-000886,Emily Sanchez,39,Female,Consumer,South William,North Rhine,Germany,West,66616,52.31
+CUST-000887,Christopher Fields,24,Female,VIP,West Stevenchester,Ohio,USA,Central,9080,73.99
+CUST-000888,Amber Jackson,49,Male,Consumer,North Joseph,Wales,UK,West,77331,76.35
+CUST-000889,Shannon Smith,73,Male,Consumer,West Ashley,Wales,UK,West,58956,17.64
+CUST-000890,Teresa Smith,44,Female,Premium,Port Tammy,New York,USA,East,49430,60.07
+CUST-000891,Omar Bell,36,Male,Consumer,New Stephanie,Pennsylvania,USA,East,73265,45.09
+CUST-000892,Brandon Stevenson,74,Male,VIP,Woodwardport,Georgia,USA,South,86098,50.63
+CUST-000893,Jessica Lutz,29,Male,Premium,Nelsonview,Alberta,Canada,Central,89629,72.11
+CUST-000894,Nicole Dougherty,35,Female,Consumer,New Mary,Baden-WÃ¼rttemberg,Germany,South,37373,22.35
+CUST-000895,John Bird,22,Male,Premium,West Christopherville,Texas,USA,South,18805,28.44
+CUST-000896,Robin Anderson,64,Male,Consumer,Clarkhaven,England,UK,North,42221,51.86
+CUST-000897,Glenn Peters,55,Female,Consumer,Tiffanymouth,England,UK,North,36285,71.62
+CUST-000898,Kristin Banks,49,Male,Consumer,Jasonmouth,Michigan,USA,Central,2581,29.04
+CUST-000899,David Stanton,34,Female,Consumer,New Thomastown,Tamil Nadu,India,South,88673,55.73
+CUST-000900,Gregory Tate,29,Male,Consumer,Farmerside,Scotland,UK,North,11137,53.8
+CUST-000901,Albert Paul,61,Male,Consumer,New Anthonymouth,Pennsylvania,USA,East,88613,48.27
+CUST-000902,Christopher Austin,62,Female,Business,Careystad,Michigan,USA,Central,51193,55.05
+CUST-000903,Tina Coffey,40,Female,Consumer,North Stevenborough,New York,USA,East,58772,46.78
+CUST-000904,James Nicholson,27,Male,Consumer,Erinstad,Georgia,USA,South,25602,24.7
+CUST-000905,Vincent Jackson,39,Female,Consumer,Lindseybury,Pennsylvania,USA,East,31205,28.97
+CUST-000906,Faith Cunningham,19,Female,VIP,West Trevorborough,California,USA,West,1436,47.7
+CUST-000907,Jordan Hudson,25,Female,Premium,Rodriguezview,Hesse,Germany,Central,75094,55.2
+CUST-000908,James Gregory,58,Female,Premium,Lake Joanne,California,USA,West,88604,63.34
+CUST-000909,Sharon Davidson,34,Male,Consumer,New Davidland,Scotland,UK,North,17203,59.49
+CUST-000910,Joshua Frazier,27,Female,Premium,New Jessica,North Carolina,USA,South,36457,47.1
+CUST-000913,Nicole Walker,24,Female,Premium,Simpsonhaven,Ohio,USA,Central,6198,42.44
+CUST-000914,Leslie Myers,35,Female,Consumer,Samanthaside,New York,USA,East,59334,67.84
+CUST-000915,Veronica Perez,27,Female,VIP,Christophershire,Michigan,USA,Central,3826,48.68
+CUST-000916,Frank Collins,50,Female,Premium,Rosariobury,California,USA,West,26306,30.8
+CUST-000917,Laura Mcconnell,37,Female,Consumer,North Timothytown,North Carolina,USA,South,78165,47.03
+CUST-000918,Susan Wall,57,Male,Premium,Johnfort,Georgia,USA,South,31743,62.15
+CUST-000919,Kimberly Harvey,36,Male,Consumer,Aprilbury,Texas,USA,South,10057,37.79
+CUST-000920,Terri Rangel,63,Male,Business,Lake Seanville,Ohio,USA,Central,11712,21.74
+CUST-000921,Bryan Lang,43,Male,Consumer,Edwardsland,Wales,UK,West,17217,35.55
+CUST-000922,Curtis Brown,18,Male,Business,West Cherylchester,England,UK,North,9124,15.48
+CUST-000923,Christina Jenkins,65,Male,Consumer,West Melissafurt,Scotland,UK,North,13061,65.49
+CUST-000924,Christine Morgan,39,Male,VIP,South Patrickchester,Pennsylvania,USA,East,81793,11.57
+CUST-000925,Daniel Smith,23,Female,Premium,South Zacharyshire,Florida,USA,South,25729,48.49
+CUST-000926,David Hicks,41,Female,Premium,New Kristineborough,Georgia,USA,South,75633,27.59
+CUST-000927,John Robles,49,Male,Consumer,Robertmouth,Michigan,USA,Central,24870,6.03
+CUST-000928,Susan Webster,59,Female,Premium,East Larrychester,Texas,USA,South,67757,14.61
+CUST-000929,Dylan Parker,45,Female,Premium,Brandyside,Georgia,USA,South,19588,77.1
+CUST-000930,Brenda Gregory,35,Female,Premium,Kellytown,Texas,USA,South,68354,11.58
+CUST-000931,Robert Gonzalez,72,Female,Business,East Williamside,Ontario,Canada,East,7658,44.59
+CUST-000932,Matthew Contreras,39,Male,Premium,Lake Rebekah,Pennsylvania,USA,East,9466,42.79
+CUST-000933,Ashlee Rogers,46,Female,Business,Greenemouth,California,USA,West,76314,22.24
+CUST-000934,Shawn Mccormick,27,Male,VIP,Robertburgh,Lower Saxony,Germany,North,14243,43.87
+CUST-000935,Jeffrey Hall,19,Female,Premium,South Jeffreytown,Texas,USA,South,84225,26.51
+CUST-000936,Lindsay Bennett,24,Female,Business,East Timothy,Michigan,USA,Central,43953,6.83
+CUST-000937,Alejandro Howard,18,Male,Business,Lopeztown,North Carolina,USA,South,48056,50.27
+CUST-000938,Brenda Cannon,44,Female,Business,East Kellyborough,Florida,USA,South,83251,17.34
+CUST-000939,Jeffery Green,61,Male,VIP,North Jamesport,Ohio,USA,Central,23326,39.04
+CUST-000940,Gregory Smith,59,Male,Consumer,West Melanie,California,USA,West,32740,58.96
+CUST-000941,Derrick Pena,47,Female,Consumer,Reneetown,Alberta,Canada,Central,89296,36.14
+CUST-000942,John Pacheco,68,Male,Consumer,West Sharonport,North Carolina,USA,South,60296,43.7
+CUST-000943,Nicole Johns,19,Female,Premium,New Tiffany,South Australia,Australia,South,82185,31.58
+CUST-000944,James Gray,34,Female,Premium,North Drewberg,Wales,UK,West,25357,69.11
+CUST-000945,John Williams,29,Female,Premium,Louischester,Texas,USA,South,83881,12.13
+CUST-000946,Mark Brown,49,Male,Consumer,Port Amanda,North Rhine,Germany,West,19973,44.62
+CUST-000947,Norma Clark,64,Male,Premium,Moniquehaven,Wales,UK,West,77057,33.73
+CUST-000948,William Potter,31,Male,Premium,Port Thomasland,Illinois,USA,Central,22446,14.88
+CUST-000949,Marc Brooks,73,Female,VIP,Victormouth,Wales,UK,West,23962,42.05
+CUST-000950,Joseph Morales,24,Female,Premium,Baldwinfort,California,USA,West,62597,23.76
+CUST-000951,Michelle Foster,57,Female,Premium,East Jeffreyborough,Georgia,USA,South,59756,35.59
+CUST-000952,Eric Kirby,57,Male,Consumer,Ronaldfurt,Pennsylvania,USA,East,75391,19.86
+CUST-000953,Christopher Wallace,73,Female,Business,Andreaberg,Illinois,USA,Central,99017,19.53
+CUST-000955,William Rogers,24,Female,Consumer,Mcdonaldchester,New South Wales,Australia,East,48671,45.77
+CUST-000956,Linda Stewart,67,Male,Consumer,Johnsonmouth,Florida,USA,South,31144,36.2
+CUST-000957,Joseph Jones,43,Male,VIP,West Meganhaven,Florida,USA,South,72151,12.85
+CUST-000958,Dawn Hartman,71,Female,Business,North David,Texas,USA,South,47717,41.14
+CUST-000959,Benjamin Gonzalez,65,Female,Consumer,Lake Mark,California,USA,West,40178,58.08
+CUST-000960,Julie Mack,52,Female,Consumer,Jamesberg,England,UK,North,99117,24.33
+CUST-000381,Jennifer Daniels,74,Non-Binary,Consumer,Welchshire,Ohio,USA,Central,57514,7.28
+CUST-000961,Lynn Logan,69,Male,Premium,Alanport,Georgia,USA,South,37443,61.92
+CUST-000962,Diana Kennedy,61,Male,Consumer,Bautistashire,North Carolina,USA,South,99828,65.83
+CUST-000963,Jennifer Clark,45,Female,Consumer,Port Raymond,Western Australia,Australia,West,30244,45.31
+CUST-000964,Katherine Sharp,18,Female,Premium,New Brenda,England,UK,North,72933,38.51
+CUST-000965,Megan Patterson,62,Male,Premium,Petersonland,Pennsylvania,USA,East,41536,58.41
+CUST-000966,Anthony Taylor,49,Male,Consumer,Clarkmouth,Georgia,USA,South,73697,52.51
+CUST-000967,Vincent Hopkins,67,Female,Consumer,West Sherry,North Rhine,Germany,West,1769,66.64
+CUST-000968,Gina Powell,22,Male,Consumer,Matthewchester,Abu Dhabi,UAE,South,56300,38.38
+CUST-000969,Kristen Weeks,36,Female,Consumer,Marktown,Texas,USA,South,74894,40.65
+CUST-000970,Robin Berry,40,Female,Consumer,West Ashley,Wales,UK,West,79537,15.88
+CUST-000971,Bryce Hughes,73,Male,Premium,Bairdborough,Northern Ireland,UK,West,51702,74.89
+CUST-000972,Danielle Torres,46,Male,Consumer,Rodriguezshire,Michigan,USA,Central,59684,57
+CUST-000256,Antonio Barker,49,Non-Binary,Consumer,Garciaside,Queensland,Australia,North,29901,9.21
+CUST-000973,Rhonda Cruz,55,Female,Premium,North Emily,Illinois,USA,Central,23784,67.37
+CUST-010663,Chad Brown,25,Non-Binary,VIP,Lake Jennifer,Scotland,UK,North,76428,8.32
+CUST-000974,Eric Rodriguez,47,Male,Premium,Johnsonborough,Hesse,Germany,Central,9609,24.59
+CUST-000975,Stephanie Glenn,56,Male,Consumer,East Kelly,Georgia,USA,South,69234,25.62
+CUST-000976,Lisa Ortega,47,Female,Consumer,East Markchester,Uttar Pradesh,India,North,51763,11.33
+CUST-000977,Briana Shaw,70,Male,Consumer,Mendozaland,South Australia,Australia,South,51487,16.53
+CUST-000978,Sean Summers,74,Male,Consumer,Port Jamie,Illinois,USA,Central,57150,65.35
+CUST-000979,Natasha Stevens,22,Male,Consumer,New Barbara,Wales,UK,West,41174,37.9
+CUST-000980,Isabella Dawson,27,Male,Consumer,Hilltown,Quebec,Canada,East,19203,54.48
+CUST-000981,John Yoder,48,Female,Consumer,New Mark,Florida,USA,South,75110,28.61
+CUST-000983,Ashley Long,67,Male,Premium,Peterburgh,Scotland,UK,North,54902,12.18
+CUST-000984,Nicole Medina,43,Male,Consumer,Ellisburgh,North Carolina,USA,South,92057,66.58
+CUST-000985,Robert Gill,19,Female,VIP,East Nicoleburgh,Ohio,USA,Central,36385,38.61
+CUST-000986,Katie Nguyen,30,Male,Consumer,Lake Jessicaborough,Ohio,USA,Central,65183,27.54
+CUST-000987,Bradley Johnson,23,Female,VIP,West Charlesville,Georgia,USA,South,66613,42.34
+CUST-000988,Randy Smith,20,Male,Consumer,Martinborough,Michigan,USA,Central,66831,60.89
+CUST-000989,Kaitlyn Washington,51,Female,Consumer,Jamesfurt,North Carolina,USA,South,25981,65.46
+CUST-000990,Stephanie Taylor,61,Female,Consumer,Lake Sallymouth,Pennsylvania,USA,East,88357,64.58
+CUST-000991,Catherine Thompson,63,Female,VIP,North Amybury,North Carolina,USA,South,94031,45.01
+CUST-000993,Emily Smith,50,Male,Consumer,New Judithburgh,Scotland,UK,North,10670,70.26
+CUST-010190,Jay Johnson,52,Non-Binary,Premium,Ritterville,Florida,USA,South,39683,21.03
+CUST-000994,Lisa Davidson,71,Male,Business,Ericstad,California,USA,West,23823,56.99
+CUST-010727,Carly Williams,53,Non-Binary,Premium,East Michael,Georgia,USA,South,22376,10.3
+CUST-000995,Regina Gonzalez,30,Female,Consumer,South Heather,Illinois,USA,Central,83704,53.21
+CUST-000996,Lori Frazier,39,Female,Consumer,South Hannahmouth,Wales,UK,West,7371,76.15
